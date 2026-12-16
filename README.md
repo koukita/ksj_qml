@@ -9,7 +9,7 @@ QGISプラグイン「KSJ Browser」と組み合わせて使うと、手軽に�
 
 1. QGISで「設定 → ユーザープロファイル → 現在のプロファイルフォルダを開く」
 2. `processing/scripts` フォルダを開く（なければ作成する）
-3. ksj_qml_style_register.pyとKSJ_QMLフォルダを、`scripts` フォルダに保存する
+3. `ksj_qml_style_register.py`と`KSJ_QML`フォルダを、`scripts` フォルダに保存する
 4. QGISを再起動する（またはプロセシングツールボックスの更新ボタン）
 5. プロセシングツールボックスに
    「スクリプト → 国土数値情報 → 国土数値情報スタイル一括登録」
