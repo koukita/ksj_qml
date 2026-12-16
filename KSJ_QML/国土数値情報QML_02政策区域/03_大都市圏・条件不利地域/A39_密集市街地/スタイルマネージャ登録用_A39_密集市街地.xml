@@ -1,0 +1,1808 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="fill" name="KSJ_A39_密集市街地_不燃領域率定義_1：旧建設省方式" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,不燃領域率定義">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{dcbd9b89-e9f8-4ae6-9736-6e70679f1cbe}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_不燃領域率定義_2：東京都方式" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,不燃領域率定義">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{80cb5f52-1218-4416-ac6c-3ee80ce494a6}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_不燃領域率定義_3：大阪府方式" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,不燃領域率定義">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e2126429-958a-4063-a26d-a3493ebb17b8}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_不燃領域率定義_4：市区町独自方式" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,不燃領域率定義">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e0f6a6c2-6c36-4a65-a340-88cd562a2d51}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="118,183,178,200,rgb:0.4627451,0.7176471,0.6980392,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="70,109,106,255,rgb:0.2745098,0.427451,0.4156863,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_不燃領域率定義_5：その他" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,不燃領域率定義">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{86031303-603c-45ce-9867-c87b5eb6ce32}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="89,161,79,200,rgb:0.3490196,0.6313725,0.3098039,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="53,96,47,255,rgb:0.2078431,0.3764706,0.1843137,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_不燃領域率定義_6：不明" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,不燃領域率定義">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{56bd30df-eafa-47bf-ab57-f1e97179bcfc}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="237,201,72,200,rgb:0.9294118,0.7882353,0.2823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="142,120,43,255,rgb:0.5568627,0.4705882,0.1686275,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_地区分割フラグ_1：分割あり（飛び地等）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,地区分割フラグ">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ea068b38-d460-4d97-9202-0a286b3c3452}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_01：北海道" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ee295018-ae84-4831-8e2a-16d0b61eccbd}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,126,155,200,rgb:0.227451,0.4941176,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,75,93,255,rgb:0.1333333,0.2941176,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_02：青森県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f122864c-7bb7-40a6-9d58-45524743b96c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="217,218,108,200,rgb:0.8509804,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,130,64,255,rgb:0.5098039,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_03：岩手県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c2e0eec1-7deb-4551-98c6-1b50ce32d9eb}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="174,45,225,200,rgb:0.6823529,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="104,27,135,255,rgb:0.4078431,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_04：宮城県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{fcb919bc-2d83-4401-a7d0-459be79abfab}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,99,200,rgb:0.227451,0.6078431,0.3882353,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,59,255,rgb:0.1333333,0.3647059,0.2313725,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_05：秋田県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{bec0eede-097f-40a3-9769-3aa9f67003eb}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,122,108,200,rgb:0.854902,0.4784314,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,73,64,255,rgb:0.5098039,0.2862745,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_06：山形県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{59241ad9-3d79-4e2c-8013-9b5d10adb81e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,73,225,200,rgb:0.1764706,0.2862745,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,43,135,255,rgb:0.1058824,0.1686275,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_07：福島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ed78f732-e93d-4447-8da3-598e3f624fad}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="102,155,58,200,rgb:0.4,0.6078431,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="61,93,34,255,rgb:0.2392157,0.3647059,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_08：茨城県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{3658d9f8-1211-4727-af7d-82efd506c828}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,189,200,rgb:0.854902,0.4235294,0.7411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,113,255,rgb:0.5098039,0.2509804,0.4431373,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_09：栃木県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1f9c76aa-292a-4fc3-99b9-521e3e2d89b4}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,218,200,rgb:0.1764706,0.8823529,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,130,255,rgb:0.1058824,0.5294118,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_10：群馬県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e72b602f-d36d-470f-9673-e9a94cda5c5d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,123,58,200,rgb:0.6078431,0.4823529,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,73,34,255,rgb:0.3647059,0.2862745,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_11：埼玉県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{9f45892e-f814-4223-a1d4-2a1499094147}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="150,108,218,200,rgb:0.5882353,0.4235294,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="90,64,130,255,rgb:0.3529412,0.2509804,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_12：千葉県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c1e45b01-69cd-428b-87de-d27fd58f9f99}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,61,200,rgb:0.1764706,0.8823529,0.2392157,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,36,255,rgb:0.1058824,0.5294118,0.1411765,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_13：東京都" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ed635047-647b-44b5-9153-be9b62666367}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,58,78,200,rgb:0.6078431,0.227451,0.3058824,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,34,46,255,rgb:0.3647059,0.1333333,0.1803922,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_14：神奈川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a360c187-37b7-4860-b6e3-19367b63792c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,162,218,200,rgb:0.4235294,0.6352941,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,97,130,255,rgb:0.2509804,0.3803922,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_15：新潟県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a24bdbc4-eb77-493d-a73b-a32d61f24d2f}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="186,225,45,200,rgb:0.7294118,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="111,135,27,255,rgb:0.4352941,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_16：富山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{8d07e721-0ea3-4835-80fc-1a399bee7ce3}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="147,58,155,200,rgb:0.5764706,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="88,34,93,255,rgb:0.345098,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_17：石川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{8ba2c050-e27c-4d13-b741-fa7bef33ee18}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,218,177,200,rgb:0.4235294,0.854902,0.6941176,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,130,106,255,rgb:0.2509804,0.5098039,0.4156863,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_18：福井県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c1576e76-ec9a-4eda-b296-fb46ae301f61}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,106,45,200,rgb:0.8823529,0.4156863,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,63,27,255,rgb:0.5294118,0.2470588,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_19：山梨県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{da59babd-f1b2-41d1-a26e-0d62a3f798a6}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="63,58,155,200,rgb:0.2470588,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="37,34,93,255,rgb:0.145098,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_20：長野県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{fbb6deb9-5b3c-442b-b9a5-733bd4704778}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="135,218,108,200,rgb:0.5294118,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,130,64,255,rgb:0.3176471,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_21：岐阜県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f1c3f3f1-dfe5-4f84-b62a-ede543e7bc2e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,45,141,200,rgb:0.8823529,0.1764706,0.5529412,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,27,84,255,rgb:0.5294118,0.1058824,0.3294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_22：静岡県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{9ca0bb83-a149-40b0-a83a-23b36e969785}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,138,155,200,rgb:0.227451,0.5411765,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,82,93,255,rgb:0.1333333,0.3215686,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_23：愛知県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{bcc2201a-6a74-4ab2-a35c-67c8473d3587}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,205,108,200,rgb:0.854902,0.8039216,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,123,64,255,rgb:0.5098039,0.4823529,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_24：三重県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c2a1c385-c26c-4cf9-9015-912e196058eb}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="151,45,225,200,rgb:0.5921569,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="90,27,135,255,rgb:0.3529412,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_25：滋賀県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{77fe7956-41ed-4cd1-8696-8309abec0328}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,87,200,rgb:0.227451,0.6078431,0.3411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,52,255,rgb:0.1333333,0.3647059,0.2039216,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_26：京都府" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{410bc892-1d7d-45fc-a633-832395e7a41f}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,108,200,rgb:0.854902,0.4235294,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,64,255,rgb:0.5098039,0.2509804,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_27：大阪府" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{54ce0654-edce-4e1a-94bc-43d9702fdb5e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,96,225,200,rgb:0.1764706,0.3764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,57,135,255,rgb:0.1058824,0.2235294,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_28：兵庫県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e80cd57f-68c6-471e-a32e-c023172507c6}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="114,155,58,200,rgb:0.4470588,0.6078431,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="68,93,34,255,rgb:0.2666667,0.3647059,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_29：奈良県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0f299a4b-8d9f-4745-82b7-6236f9868fa3}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,203,200,rgb:0.854902,0.4235294,0.7960784,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,121,255,rgb:0.5098039,0.2509804,0.4745098,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_30：和歌山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e0451735-637d-43ff-b43b-cfcc9de37879}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,195,200,rgb:0.1764706,0.8823529,0.7647059,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,117,255,rgb:0.1058824,0.5294118,0.4588235,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_31：鳥取県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{373a78aa-08d7-4a66-a597-d236fabd89aa}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,111,58,200,rgb:0.6078431,0.4352941,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,66,34,255,rgb:0.3647059,0.2588235,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_32：島根県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d0d0fe0f-e607-4315-a980-fb6d78125d94}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="136,108,218,200,rgb:0.5333333,0.4235294,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,64,130,255,rgb:0.3176471,0.2509804,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_33：岡山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b1da1153-c993-46c9-9d89-4ad2dc1a7233}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="51,225,45,200,rgb:0.2,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="30,135,27,255,rgb:0.1176471,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_34：広島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{04918213-ef40-4e5e-a4fc-52647f5ce1d7}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,58,90,200,rgb:0.6078431,0.227451,0.3529412,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,34,54,255,rgb:0.3647059,0.1333333,0.2117647,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_35：山口県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f006522c-1f68-446e-88c7-c1e4f92387dd}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,176,218,200,rgb:0.4235294,0.6901961,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,105,130,255,rgb:0.2509804,0.4117647,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_36：徳島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e892a53a-d5bd-4df7-ab60-eb03163e7443}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="209,225,45,200,rgb:0.8196078,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="125,135,27,255,rgb:0.4901961,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_37：香川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5c94a8cc-6144-4d84-9006-19e9ae547f89}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="135,58,155,200,rgb:0.5294118,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,34,93,255,rgb:0.3176471,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_38：愛媛県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2eea7372-1a91-4824-9f83-f64b0fe4baa8}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,218,163,200,rgb:0.4235294,0.854902,0.6392157,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,130,97,255,rgb:0.2509804,0.5098039,0.3803922,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_39：高知県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{7ed61b44-3a12-46d8-a450-3529b16eb01a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,83,45,200,rgb:0.8823529,0.3254902,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,49,27,255,rgb:0.5294118,0.1921569,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_40：福岡県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{18761f74-63ea-4a7f-bf16-18bb71b5ed8d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,66,155,200,rgb:0.227451,0.2588235,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,39,93,255,rgb:0.1333333,0.1529412,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_41：佐賀県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{bcb5b530-f5f2-4b84-895d-44e3d0d4f4cb}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="149,218,108,200,rgb:0.5843137,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="89,130,64,255,rgb:0.3490196,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_42：長崎県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{562c43c7-15e6-4123-86ae-dab52c887a93}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,45,164,200,rgb:0.8823529,0.1764706,0.6431373,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,27,98,255,rgb:0.5294118,0.1058824,0.3843137,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_43：熊本県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{76bd0060-49e9-4cf8-8e63-eb6825858a62}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,150,155,200,rgb:0.227451,0.5882353,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,90,93,255,rgb:0.1333333,0.3529412,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_44：大分県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{dec353bc-69ad-488d-a592-8ee71b7ea78a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,191,108,200,rgb:0.854902,0.7490196,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,114,64,255,rgb:0.5098039,0.4470588,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_45：宮崎県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{4bbba67d-416d-415a-8759-3a6acdc6b47d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="128,45,225,200,rgb:0.5019608,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="76,27,135,255,rgb:0.2980392,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_46：鹿児島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f05b6d9c-2dbe-444e-bff1-59ee9aea9757}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,75,200,rgb:0.227451,0.6078431,0.2941176,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,45,255,rgb:0.1333333,0.3647059,0.1764706,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_都道府県コード_47：沖縄県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2cb5534f-6b56-441e-895a-1531ae28a506}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,121,200,rgb:0.854902,0.4235294,0.4745098,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,72,255,rgb:0.5098039,0.2509804,0.2823529,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_防災再開発促進地区指定_1：概ね重複指定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,防災再開発促進地区指定">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{13c1d47f-75fc-4130-b791-a9018b98eae4}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_防災再開発促進地区指定_2：一部指定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,防災再開発促進地区指定">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{707ad3a5-3a70-4f88-8534-db6a9019412a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_防災再開発促進地区指定_3：未指定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,防災再開発促進地区指定">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{95cd9105-0750-4b22-8529-213d34997cda}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A39_密集市街地_防災再開発促進地区指定_4：不明" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A39 密集市街地,防災再開発促進地区指定">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{52f75ab2-5a1b-429a-b2ab-98a831778b3c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="118,183,178,200,rgb:0.4627451,0.7176471,0.6980392,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="70,109,106,255,rgb:0.2745098,0.427451,0.4156863,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

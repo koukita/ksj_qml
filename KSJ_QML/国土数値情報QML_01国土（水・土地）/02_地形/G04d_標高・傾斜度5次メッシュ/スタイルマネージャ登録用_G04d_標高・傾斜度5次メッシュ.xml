@@ -1,0 +1,630 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最低標高コード_0：その他" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最低標高コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c18ddbde-5b60-453e-b984-676dd19ed8da}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="229,229,229,200,rgb:0.8980392,0.8980392,0.8980392,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="137,137,137,255,rgb:0.5372549,0.5372549,0.5372549,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最低標高コード_5：海面下" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最低標高コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{3ac67b61-03b4-4edc-b8f1-25bdfd2073e2}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="49,130,189,200,rgb:0.1921569,0.5098039,0.7411765,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="29,78,113,255,rgb:0.1137255,0.3058824,0.4431373,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_0：方向なし" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{89688da9-9d28-46e1-866c-22688aedf469}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="189,189,189,200,rgb:0.7411765,0.7411765,0.7411765,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="113,113,113,255,rgb:0.4431373,0.4431373,0.4431373,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_1：北" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{1c8a640b-7eca-4411-9507-60e8b3a1a857}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="228,26,28,200,rgb:0.8941176,0.1019608,0.1098039,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="136,15,16,255,rgb:0.5333333,0.0588235,0.0627451,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_2：北東" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{680f62c8-2612-48f1-9fcc-285779d23bf4}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,127,0,200,rgb:1,0.4980392,0,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,76,0,255,rgb:0.6,0.2980392,0,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_3：東" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{73524024-b115-49c1-b833-bf8142553269}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,217,47,200,rgb:1,0.8509804,0.1843137,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,130,28,255,rgb:0.6,0.5098039,0.1098039,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_4：東南" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{b70fce4a-eb4d-4cc2-b8be-4cdfa34ae55e}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="77,175,74,200,rgb:0.3019608,0.6862745,0.2901961,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="46,105,44,255,rgb:0.1803922,0.4117647,0.172549,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_5：南" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{e1290e82-fceb-429f-a5c6-7235226b0748}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="55,126,184,200,rgb:0.2156863,0.4941176,0.7215686,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="33,75,110,255,rgb:0.1294118,0.2941176,0.4313725,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_6：南西" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{fa806a8a-83b9-4f40-8e88-b799ea9acdba}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="152,78,163,200,rgb:0.5960784,0.3058824,0.6392157,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="91,46,97,255,rgb:0.3568627,0.1803922,0.3803922,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_7：西" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{11b151d9-b681-49fb-8244-4fd55e3d0a76}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="166,86,40,200,rgb:0.6509804,0.3372549,0.1568627,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="99,51,24,255,rgb:0.3882353,0.2,0.0941176,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最大傾斜方向_8：北西" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最大傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c2227915-dd0b-4937-a3cc-49dba4bff3c1}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="247,129,191,200,rgb:0.9686275,0.5058824,0.7490196,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="148,77,114,255,rgb:0.5803922,0.3019608,0.4470588,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_0：方向なし" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{53dfb716-657a-41eb-8041-af51cfa29edf}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="189,189,189,200,rgb:0.7411765,0.7411765,0.7411765,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="113,113,113,255,rgb:0.4431373,0.4431373,0.4431373,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_1：北" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{4ed4d1d6-2402-4f40-8582-e24c6b5633f9}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="228,26,28,200,rgb:0.8941176,0.1019608,0.1098039,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="136,15,16,255,rgb:0.5333333,0.0588235,0.0627451,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_2：北東" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c8281e9d-d964-4be5-a82b-3d492450e72e}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,127,0,200,rgb:1,0.4980392,0,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,76,0,255,rgb:0.6,0.2980392,0,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_3：東" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{9db4a84c-9046-4dd1-b411-e8bd80c7f0c3}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,217,47,200,rgb:1,0.8509804,0.1843137,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,130,28,255,rgb:0.6,0.5098039,0.1098039,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_4：東南" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{46a66e8d-605b-403b-b021-902e361100ab}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="77,175,74,200,rgb:0.3019608,0.6862745,0.2901961,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="46,105,44,255,rgb:0.1803922,0.4117647,0.172549,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_5：南" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{8544f4cd-0445-4b35-8031-c68a0b682aa7}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="55,126,184,200,rgb:0.2156863,0.4941176,0.7215686,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="33,75,110,255,rgb:0.1294118,0.2941176,0.4313725,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_6：南西" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{cbdb574e-b8d4-4dfd-934a-08ff5a8401fa}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="152,78,163,200,rgb:0.5960784,0.3058824,0.6392157,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="91,46,97,255,rgb:0.3568627,0.1803922,0.3803922,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_7：西" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{91c4deb2-00f6-4f71-8003-82235594dc32}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="166,86,40,200,rgb:0.6509804,0.3372549,0.1568627,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="99,51,24,255,rgb:0.3882353,0.2,0.0941176,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_G04d_標高・傾斜度5次メッシュ_最小傾斜方向_8：北西" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,G04d 標高・傾斜度5次メッシュ,最小傾斜方向">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{5cc3535c-1b49-4ac7-abdc-7b84ca0485f5}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="247,129,191,200,rgb:0.9686275,0.5058824,0.7490196,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="148,77,114,255,rgb:0.5803922,0.3019608,0.4470588,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

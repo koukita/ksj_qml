@@ -1,0 +1,165 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol name="KSJ_A28_世界自然遺産_世界自然遺産名称コード_01：知床" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A28 世界自然遺産,世界自然遺産名称コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{d18c614b-8e4a-4d25-9ac5-a7373c0fbf68}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A28_世界自然遺産_世界自然遺産名称コード_02：白神山地" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A28 世界自然遺産,世界自然遺産名称コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{68f89e53-8ecb-483f-bfdd-d09506b21206}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A28_世界自然遺産_世界自然遺産名称コード_03：屋久島" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A28 世界自然遺産,世界自然遺産名称コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{fd0ea3ed-68ad-4688-99ac-e24f9114ac6f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A28_世界自然遺産_世界自然遺産名称コード_04：小笠原" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A28 世界自然遺産,世界自然遺産名称コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{20271375-8f09-4d79-8957-52b8a72cc33d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="118,183,178,200,rgb:0.4627451,0.7176471,0.6980392,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="70,109,106,255,rgb:0.2745098,0.427451,0.4156863,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A28_世界自然遺産_世界自然遺産名称コード_05：奄美大島、徳之島、沖縄県北部及び西表島" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A28 世界自然遺産,世界自然遺産名称コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{9dbed49c-01e5-4563-b875-6dd6c2dd32a3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="89,161,79,200,rgb:0.3490196,0.6313725,0.3098039,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="53,96,47,255,rgb:0.2078431,0.3764706,0.1843137,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

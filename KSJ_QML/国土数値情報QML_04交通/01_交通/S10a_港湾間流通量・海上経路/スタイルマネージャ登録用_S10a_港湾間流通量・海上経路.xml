@@ -1,0 +1,292 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S10a_港湾間流通量・海上経路_積載可能貨物量_化成品輸送可否_×：輸送不可" frame_rate="10" tags="国土数値情報,S10a 港湾間流通量・海上経路,積載可能貨物量_化成品輸送可否">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{846ddd42-981b-4dd0-b2c6-ed848fadbb0a}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="215,48,31,255,rgb:0.8431373,0.1882353,0.1215686,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S10a_港湾間流通量・海上経路_積載可能貨物量_化成品輸送可否_○：輸送可" frame_rate="10" tags="国土数値情報,S10a 港湾間流通量・海上経路,積載可能貨物量_化成品輸送可否">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{d4ea7642-c6e7-443f-b91f-562f3ad3903a}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="26,152,80,255,rgb:0.1019608,0.5960784,0.3137255,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S10a_港湾間流通量・海上経路_船種_RORO船" frame_rate="10" tags="国土数値情報,S10a 港湾間流通量・海上経路,船種">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{ccf44e80-adfe-4752-99cd-71d632d12c95}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="152,78,163,255,rgb:0.5960784,0.3058824,0.6392157,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S10a_港湾間流通量・海上経路_船種_フェリー" frame_rate="10" tags="国土数値情報,S10a 港湾間流通量・海上経路,船種">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{9fdbd23d-59f4-47a2-9bf7-efe2d71d5e00}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="27,158,119,255,rgb:0.1058824,0.6196078,0.4666667,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S10a_港湾間流通量・海上経路_船種_貨客船" frame_rate="10" tags="国土数値情報,S10a 港湾間流通量・海上経路,船種">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{4c4a3290-1e14-4b66-ad11-2340ec3e28cb}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="55,126,184,255,rgb:0.2156863,0.4941176,0.7215686,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S10a_港湾間流通量・海上経路_船種_貨物船" frame_rate="10" tags="国土数値情報,S10a 港湾間流通量・海上経路,船種">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{2536389b-bc62-4786-802e-e47dbb4c5fd1}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="140,86,75,255,rgb:0.5490196,0.3372549,0.2941176,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

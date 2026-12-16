@@ -1,0 +1,1685 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_利雪施設_位置特定レベル_1：位置特定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a9edecdd-150d-40d8-a490-5aba85cfd1a1}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="222,235,247,255,rgb:0.8705882,0.9215686,0.9686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_利雪施設_位置特定レベル_2：号レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a8e511b0-3d42-4d68-a12e-2d211acb9696}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="168,207,228,255,rgb:0.6588235,0.8117647,0.8941176,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_利雪施設_位置特定レベル_3：番地レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{951a409b-a048-4437-ac36-0e7e0d0c5dd6}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="124,183,217,255,rgb:0.4862745,0.7176471,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_利雪施設_位置特定レベル_4：大字レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d01291e6-85b9-44ca-b3df-63c70918937b}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="86,160,206,255,rgb:0.3372549,0.627451,0.8078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_利雪施設_位置特定レベル_5：町丁目レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e552ac4a-6574-4e02-a69c-4ed3cfff57a6}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="54,135,192,255,rgb:0.2117647,0.5294118,0.7529412,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_利雪施設_位置特定レベル_6：市区町村レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6f371487-b8ab-4a86-9e50-5604deebe7ea}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="28,102,168,255,rgb:0.1098039,0.4,0.6588235,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_利雪施設_位置特定レベル_7：都道府県レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b871051d-e9a1-4a04-a330-8fd5194cab36}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="8,48,107,255,rgb:0.0313725,0.1882353,0.4196078,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_平均風速（気象観測点）_位置特定レベル_1：位置特定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b35c5e6a-d023-414d-86f7-e94563d0223d}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="222,235,247,255,rgb:0.8705882,0.9215686,0.9686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_平均風速（気象観測点）_位置特定レベル_2：号レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{434143bb-7a22-4acb-ae91-534f91c9a926}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="168,207,228,255,rgb:0.6588235,0.8117647,0.8941176,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_平均風速（気象観測点）_位置特定レベル_3：番地レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f2a4d854-3358-4dd5-a06a-c08b59c59aa5}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="124,183,217,255,rgb:0.4862745,0.7176471,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_平均風速（気象観測点）_位置特定レベル_4：大字レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{519da680-5a3a-4c50-8a53-1dbe48d21270}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="86,160,206,255,rgb:0.3372549,0.627451,0.8078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_平均風速（気象観測点）_位置特定レベル_5：町丁目レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{4260fae7-85cc-46b8-983d-8a3e6ed95f0c}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="54,135,192,255,rgb:0.2117647,0.5294118,0.7529412,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_平均風速（気象観測点）_位置特定レベル_6：市区町村レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{63a86449-a5e7-4c37-b0cc-743ecec2b29a}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="28,102,168,255,rgb:0.1098039,0.4,0.6588235,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_平均風速（気象観測点）_位置特定レベル_7：都道府県レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{17404217-10f5-43b0-a162-0fc64aa06126}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="8,48,107,255,rgb:0.0313725,0.1882353,0.4196078,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最低気温（気象観測点）_位置特定レベル_1：位置特定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{25f61b01-8475-4162-b9ec-ea0178b67fb7}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="222,235,247,255,rgb:0.8705882,0.9215686,0.9686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最低気温（気象観測点）_位置特定レベル_2：号レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{28019a00-4d30-4ad7-8e2a-c94408e2d094}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="168,207,228,255,rgb:0.6588235,0.8117647,0.8941176,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最低気温（気象観測点）_位置特定レベル_3：番地レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{84e138c6-5528-4751-bc18-20ca55f826cc}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="124,183,217,255,rgb:0.4862745,0.7176471,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最低気温（気象観測点）_位置特定レベル_4：大字レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{56efdd18-1bb7-4900-a786-6c79ff5a587a}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="86,160,206,255,rgb:0.3372549,0.627451,0.8078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最低気温（気象観測点）_位置特定レベル_5：町丁目レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d14a379b-36ef-4c96-807e-c486722c71a7}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="54,135,192,255,rgb:0.2117647,0.5294118,0.7529412,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最低気温（気象観測点）_位置特定レベル_6：市区町村レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{bdb34133-252b-428e-b004-ea4b43ea787c}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="28,102,168,255,rgb:0.1098039,0.4,0.6588235,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最低気温（気象観測点）_位置特定レベル_7：都道府県レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a40bde82-c59a-46a2-be35-691d4fe4492f}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="8,48,107,255,rgb:0.0313725,0.1882353,0.4196078,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最深積雪（気象観測点）_位置特定レベル_1：位置特定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{cf2882c3-94fc-480d-8ce8-d24ff166861a}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="222,235,247,255,rgb:0.8705882,0.9215686,0.9686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最深積雪（気象観測点）_位置特定レベル_2：号レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a1e34514-b5bc-4b35-b82e-54061d7782f3}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="168,207,228,255,rgb:0.6588235,0.8117647,0.8941176,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最深積雪（気象観測点）_位置特定レベル_3：番地レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1db3dd73-2b2c-45b3-a696-f9465f15a39d}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="124,183,217,255,rgb:0.4862745,0.7176471,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最深積雪（気象観測点）_位置特定レベル_4：大字レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a1738dd9-cbf6-42d2-a795-93c29c7b4346}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="86,160,206,255,rgb:0.3372549,0.627451,0.8078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最深積雪（気象観測点）_位置特定レベル_5：町丁目レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{3f35cc14-ec70-4559-a361-a7290c4452e5}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="54,135,192,255,rgb:0.2117647,0.5294118,0.7529412,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最深積雪（気象観測点）_位置特定レベル_6：市区町村レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{515f52ef-d211-4fa4-a7a2-d1de2089dab9}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="28,102,168,255,rgb:0.1098039,0.4,0.6588235,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_最深積雪（気象観測点）_位置特定レベル_7：都道府県レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{03646ea9-6116-4e5e-b2ff-2e1f350a06b5}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="8,48,107,255,rgb:0.0313725,0.1882353,0.4196078,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_累計降雪量（気象観測点）_位置特定レベル_1：位置特定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{9305a80c-4eec-4196-a17a-d338f8a22e5d}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="222,235,247,255,rgb:0.8705882,0.9215686,0.9686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_累計降雪量（気象観測点）_位置特定レベル_2：号レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{59963e49-84fb-48a9-8bfc-34fa7699b26f}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="168,207,228,255,rgb:0.6588235,0.8117647,0.8941176,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_累計降雪量（気象観測点）_位置特定レベル_3：番地レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c56f03fb-8e5b-46a0-a37f-c11f048de3e2}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="124,183,217,255,rgb:0.4862745,0.7176471,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_累計降雪量（気象観測点）_位置特定レベル_4：大字レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c35a6b94-f6e3-47da-bd29-575dbfe4c05f}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="86,160,206,255,rgb:0.3372549,0.627451,0.8078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_累計降雪量（気象観測点）_位置特定レベル_5：町丁目レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c2457d53-cc97-4264-9af9-b842d4ba114a}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="54,135,192,255,rgb:0.2117647,0.5294118,0.7529412,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_累計降雪量（気象観測点）_位置特定レベル_6：市区町村レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f47a9289-4987-4425-9e95-f088eb6c4c99}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="28,102,168,255,rgb:0.1098039,0.4,0.6588235,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A22-m_豪雪地帯（気象データ）_累計降雪量（気象観測点）_位置特定レベル_7：都道府県レベル" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,位置特定レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{8feb488e-6827-4333-b78c-abb45b358ac3}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="8,48,107,255,rgb:0.0313725,0.1882353,0.4196078,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（除雪ボランティア）_0：集計単位が現市町村単位または消防局単位の場合で、代表市町村でない場合に付与。これを付与した市町村で、かつ代表市町村に値が入っている年の集計値には「-3」を付与する（収集した資料に値がない「-" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（除雪ボランティア）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e8609eef-e9f1-4769-8292-df15b9983db6}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="89,161,79,200,rgb:0.3490196,0.6313725,0.3098039,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="53,96,47,255,rgb:0.2078431,0.3764706,0.1843137,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（除雪ボランティア）_1：集計単位が旧市町村単位の資料から入力する場合に付与" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（除雪ボランティア）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{19dafb38-f905-4d14-a779-0cec7751b1d2}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（除雪ボランティア）_2：集計単位が現市町村単位の場合、代表市町村（※）に付与" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（除雪ボランティア）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f2f4b9e9-5c54-4717-8ced-9e18e46eff52}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（除雪ボランティア）_3：集計単位が現消防本部単位の場合、代表市町村（※）に付与" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（除雪ボランティア）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{439ead6b-11f4-497b-a73e-d681492f89c5}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（除雪ボランティア）_9：現／旧市町村／消防局単位の資料が混在する資料から入力したデータに付与" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（除雪ボランティア）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1798fd4b-9811-4c70-85f4-9bee732b95b8}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="118,183,178,200,rgb:0.4627451,0.7176471,0.6980392,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="70,109,106,255,rgb:0.2745098,0.427451,0.4156863,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（雪害）_0：集計単位が現市町村単位または消防局単位の場合で、代表市町村でない場合に付与。これを付与した市町村で、かつ代表市町村に値が入っている年の集計値には「-3」を付与する（収集した資料に値がない「-1」と区別す" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（雪害）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{25a0aeb2-859a-4d58-a212-c93105c4526c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="89,161,79,200,rgb:0.3490196,0.6313725,0.3098039,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="53,96,47,255,rgb:0.2078431,0.3764706,0.1843137,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（雪害）_1：集計単位が旧市町村単位の資料から入力する場合に付与" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（雪害）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f776e7f6-37a1-4372-bd5d-5255d7c9b95d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（雪害）_2：集計単位が現市町村単位の場合、代表市町村（※）に付与" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（雪害）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{66d92953-3617-4607-88ee-dea28a53ffe3}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（雪害）_3：集計単位が現消防本部単位の場合、代表市町村（※）に付与" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（雪害）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6c6ee55b-998c-4250-9a43-d2e647c7a944}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A22-m_豪雪地帯（気象データ）_雪害_集計単位フラグ（雪害）_9：現／旧市町村／消防局単位の資料が混在する資料から入力したデータに付与" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A22-m 豪雪地帯（気象データ）,集計単位フラグ（雪害）">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{165fefbb-cfd2-479c-ab1d-f2640f8283a1}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="118,183,178,200,rgb:0.4627451,0.7176471,0.6980392,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="70,109,106,255,rgb:0.2745098,0.427451,0.4156863,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

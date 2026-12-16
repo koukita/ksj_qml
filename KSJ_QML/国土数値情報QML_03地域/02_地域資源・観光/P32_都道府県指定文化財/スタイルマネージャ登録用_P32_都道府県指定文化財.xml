@@ -1,0 +1,2740 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol name="KSJ_P32_都道府県指定文化財_代表点区分コード_1：敷地・号・建物レベル" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,代表点区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{24dc946b-a0bf-42f6-9b8d-f496c007e5ae}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_代表点区分コード_2：番地レベル" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,代表点区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{e972cfc1-6c5c-4706-bcf0-3a26a5781a5e}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_代表点区分コード_3：大字・町丁目レベル" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,代表点区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{51d9c0be-66d7-46e2-8e63-bdc5b269c9c9}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_代表点区分コード_4：市区町村レベル" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,代表点区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1a3fd2c1-06b5-4bb7-9784-8f9793aad9e8}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_代表点区分コード_5：都道府県レベル" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,代表点区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{bbb63af8-2f34-42e1-81a7-e2358015fc8b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_代表点区分コード_9：緯度経度レベル" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,代表点区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{71095c9c-9816-4f22-a11a-867d31077ebf}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別大区分コード_1：有形文化財" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別大区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{e6ec803b-d0b5-4efd-94cc-25a70d098711}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別大区分コード_2：無形文化財" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別大区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{7896aa85-57a9-4a8b-873e-80f36f70f70a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別大区分コード_3：民俗文化財" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別大区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f75e9626-ed05-430f-b7c7-622713fcc0e3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別大区分コード_4：記念物" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別大区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c9a121f4-54ed-424c-b8d7-909ff0b153f9}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別大区分コード_5：文化的景観" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別大区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{a71dde79-062c-4fb7-9da0-987c79d483ae}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別大区分コード_6：伝統的建造物群" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別大区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{4b458482-c0b0-47de-bbc1-c9260e76f932}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別大区分コード_7：文化財の保存技術" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別大区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{25e7896c-7300-4c8b-9e62-a1097ea83505}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="176,122,161,255,rgb:0.6901961,0.4784314,0.6313725,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_11：有形文化財" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{3f8080e9-2728-4c27-873d-a481df94d844}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_21：無形文化財" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c446c8ad-b648-4497-bbde-ba4f00f78254}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_31：有形民俗文化財" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d396e31e-3132-4ce0-9102-d258798ce11e}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_32：無形民俗文化財" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{633e9fc5-9f85-4615-802e-f2bb9e0b1ba3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_41：史跡（旧跡を含む）" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{bb1d36fb-04cd-4c1d-a8e4-44f93d147670}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_42：名勝" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c3261401-965b-4b25-8c82-cfd0b0b17f00}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_43：天然記念物" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1522172a-617f-4d24-b643-8e7cd913c71d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="176,122,161,255,rgb:0.6901961,0.4784314,0.6313725,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_51：重要文化的景観" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1053c336-e444-413e-b5dd-59064358c08b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="255,157,167,255,rgb:1,0.6156863,0.654902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_61：伝統的建造物群保存地区" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c1d8c8d5-32b4-4a8d-bdc1-0b72b1397ade}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="156,117,95,255,rgb:0.6117647,0.4588235,0.372549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_種別小区分コード_71：選定保存技術" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,種別小区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{85d4e8fc-0d29-4a24-86e3-4cab7d84d539}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="186,176,172,255,rgb:0.7294118,0.6901961,0.6745098,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_01：北海道" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{da9b0883-413f-47a3-87ff-abbc81f23bd7}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,126,155,255,rgb:0.227451,0.4941176,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_02：青森県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f15e3719-fbb2-4f2e-934b-c5d151274357}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="174,45,225,255,rgb:0.6823529,0.1764706,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_03：岩手県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c69cdfd1-2c99-4269-8847-bdc7ecf56203}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,122,108,255,rgb:0.854902,0.4784314,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_04：宮城県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{b085a96d-76d2-4803-afc6-d69f77e57a97}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="102,155,58,255,rgb:0.4,0.6078431,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_05：秋田県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{66014edf-9d0a-4fed-80b4-1cc75bae2ae9}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,225,218,255,rgb:0.1764706,0.8823529,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_06：山形県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{b8225cf9-a406-4df8-895f-019e805928a0}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="150,108,218,255,rgb:0.5882353,0.4235294,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_07：福島県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{9ddb6cd1-bd4b-4b6f-8abd-afae76fcffe6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,58,78,255,rgb:0.6078431,0.227451,0.3058824,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_08：茨城県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1cc3966c-6195-49fe-9ed6-0c711ee58652}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="186,225,45,255,rgb:0.7294118,0.8823529,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_09：栃木県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{2525fa05-52b2-41d5-a4bd-6ede5c119671}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,218,177,255,rgb:0.4235294,0.854902,0.6941176,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_10：群馬県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{afeb4122-9d6b-4097-ae63-fa314a4d400b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="63,58,155,255,rgb:0.2470588,0.227451,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_11：埼玉県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{45a094d8-66dc-48d9-8183-5cf03cac84b6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,45,141,255,rgb:0.8823529,0.1764706,0.5529412,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_12：千葉県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{9b7edd70-611a-4d9f-acd6-156d5e2bb25b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,205,108,255,rgb:0.854902,0.8039216,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_13：東京都" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{548c6f37-9750-461c-a6fa-4395ed85a166}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,155,87,255,rgb:0.227451,0.6078431,0.3411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_14：神奈川県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{54fb0fc5-59f0-4160-a9dc-028a0771a6b6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,96,225,255,rgb:0.1764706,0.3764706,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_15：新潟県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{34082153-1c0d-4980-8159-1c6bf82f58f5}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,203,255,rgb:0.854902,0.4235294,0.7960784,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_16：富山県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c1bdea35-c896-4ea7-aed9-12cf87dd31dc}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,111,58,255,rgb:0.6078431,0.4352941,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_17：石川県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{95e48db8-50da-49f2-8d85-48cb3d3e5e79}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,225,45,255,rgb:0.2,0.8823529,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_18：福井県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{ead20b7f-0434-4d53-b1f4-410ccecc152d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,176,218,255,rgb:0.4235294,0.6901961,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_19：山梨県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{3a0e731a-19ea-475a-a8de-b9d41ec25c56}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="135,58,155,255,rgb:0.5294118,0.227451,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_20：長野県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d24786de-8d70-48a8-b4a6-efbf2878bbf6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,83,45,255,rgb:0.8823529,0.3254902,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_21：岐阜県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{5d9ba0f1-5379-452e-9426-e82488bf8a1a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="149,218,108,255,rgb:0.5843137,0.854902,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_22：静岡県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{3c557722-a5bf-4ec6-bf55-31337f295132}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,150,155,255,rgb:0.227451,0.5882353,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_23：愛知県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{edf04b7b-2ece-48bc-af2d-7d28709edc8b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="128,45,225,255,rgb:0.5019608,0.1764706,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_24：三重県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c7f799f6-8fdc-4fff-b7cb-36a414c5310d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,121,255,rgb:0.854902,0.4235294,0.4745098,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_25：滋賀県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{70ee4ba2-e805-46e3-94c4-0432c6048322}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="217,218,108,255,rgb:0.8509804,0.854902,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_26：京都府" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{ca8bf05d-ff06-431c-b704-eb04e43e0931}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,155,99,255,rgb:0.227451,0.6078431,0.3882353,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_27：大阪府" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{7df9609f-56cf-49a1-81b7-7e1fc55bdcc6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,73,225,255,rgb:0.1764706,0.2862745,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_28：兵庫県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{3588fcd8-729d-4114-8571-f78adb5470a5}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,189,255,rgb:0.854902,0.4235294,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_29：奈良県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{b42582a0-fc33-4614-8d32-3a573fb6a051}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,123,58,255,rgb:0.6078431,0.4823529,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_30：和歌山県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c2c8cda6-4dd0-466d-a90a-ae7ed55666ec}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,225,61,255,rgb:0.1764706,0.8823529,0.2392157,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_31：鳥取県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{77e22486-4701-49b3-958e-32e90c717281}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,162,218,255,rgb:0.4235294,0.6352941,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_32：島根県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{6a1bffa0-983a-4910-88ea-e42fc9f27281}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="147,58,155,255,rgb:0.5764706,0.227451,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_33：岡山県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{37012e68-cfec-4563-91b8-4c0cf8e56027}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,106,45,255,rgb:0.8823529,0.4156863,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_34：広島県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{5e06c033-44a9-4b32-9e5f-d6b72dd3cd7c}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="135,218,108,255,rgb:0.5294118,0.854902,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_35：山口県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{23020e2b-426f-4cc0-b817-ecef8ae0ea50}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,138,155,255,rgb:0.227451,0.5411765,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_36：徳島県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{382a38ef-9c1d-49aa-986a-114b66bbd314}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="151,45,225,255,rgb:0.5921569,0.1764706,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_37：香川県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{7442221f-bcae-4375-9f37-ae2cf5158191}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,108,255,rgb:0.854902,0.4235294,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_38：愛媛県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{cbb0c2c0-8d3a-4f8e-9094-1fc82c920f95}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="114,155,58,255,rgb:0.4470588,0.6078431,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_39：高知県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{046a0a6a-708b-404f-bada-847eba6f3900}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,225,195,255,rgb:0.1764706,0.8823529,0.7647059,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_40：福岡県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{76cff7c6-0a95-434b-a64d-30d2a720422a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="136,108,218,255,rgb:0.5333333,0.4235294,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_41：佐賀県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{7128d51d-c44d-414d-89e0-8fa2f7f04a2b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,58,90,255,rgb:0.6078431,0.227451,0.3529412,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_42：長崎県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{0babbc43-ca68-4660-bfd4-72a8977a31c0}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="209,225,45,255,rgb:0.8196078,0.8823529,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_43：熊本県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{4e5a4af6-6d73-4cdf-a7f4-575fa246d39d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,218,163,255,rgb:0.4235294,0.854902,0.6392157,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_44：大分県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{de55245e-55ad-487f-a28b-8eba1439cafe}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,66,155,255,rgb:0.227451,0.2588235,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_45：宮崎県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{2356e40b-1623-48bb-bda0-cc55a35da882}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,45,164,255,rgb:0.8823529,0.1764706,0.6431373,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_46：鹿児島県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{9cab3adc-2d6f-4d79-a9d9-ad5d95e22ce3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,191,108,255,rgb:0.854902,0.7490196,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P32_都道府県指定文化財_都道府県コード_47：沖縄県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P32 都道府県指定文化財,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{49397ed9-761f-4426-b7ee-cbd139964b14}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,155,75,255,rgb:0.227451,0.6078431,0.2941176,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

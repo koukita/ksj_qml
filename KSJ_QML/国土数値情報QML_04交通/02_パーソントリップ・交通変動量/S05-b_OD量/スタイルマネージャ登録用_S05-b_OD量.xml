@@ -1,0 +1,151 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S05-b_OD量_都市圏_1：東京" frame_rate="10" tags="国土数値情報,S05-b OD量,都市圏">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{c51f532e-42b7-4e8c-bf26-b3b287f37549}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S05-b_OD量_都市圏_2：京阪神" frame_rate="10" tags="国土数値情報,S05-b OD量,都市圏">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{b86defa7-8fdc-472b-a8ac-3622c0dd5207}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="line" name="KSJ_S05-b_OD量_都市圏_3：中京" frame_rate="10" tags="国土数値情報,S05-b OD量,都市圏">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleLine" id="{ce25f0ad-cc9a-4b0c-adec-500a492015d8}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="align_dash_pattern" />
+          <Option value="round" type="QString" name="capstyle" />
+          <Option value="5;2" type="QString" name="customdash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="customdash_map_unit_scale" />
+          <Option value="MM" type="QString" name="customdash_unit" />
+          <Option value="0" type="QString" name="dash_pattern_offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="dash_pattern_offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="dash_pattern_offset_unit" />
+          <Option value="0" type="QString" name="draw_inside_polygon" />
+          <Option value="round" type="QString" name="joinstyle" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" type="QString" name="line_color" />
+          <Option value="solid" type="QString" name="line_style" />
+          <Option value="0.7" type="QString" name="line_width" />
+          <Option value="MM" type="QString" name="line_width_unit" />
+          <Option value="0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0" type="QString" name="ring_filter" />
+          <Option value="0" type="QString" name="trim_distance_end" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_end_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_end_unit" />
+          <Option value="0" type="QString" name="trim_distance_start" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="trim_distance_start_map_unit_scale" />
+          <Option value="MM" type="QString" name="trim_distance_start_unit" />
+          <Option value="0" type="QString" name="tweak_dash_pattern_on_corners" />
+          <Option value="0" type="QString" name="use_custom_dash" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="width_map_unit_scale" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

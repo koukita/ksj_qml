@@ -1,0 +1,661 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0100：田" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{01fdacfa-2373-424e-8c9b-ba80f5976ba9}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,255,0,200,rgb:1,1,0,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,153,0,255,rgb:0.6,0.6,0,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0200：その他の農用地" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{1c5906a8-8f34-49be-9890-d991ee4eea5f}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,204,153,200,rgb:1,0.8,0.6,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,122,91,255,rgb:0.6,0.4784314,0.3568627,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0500：森林" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{b07c5ae0-9a49-4e96-9f39-c06ce047b9a3}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="0,170,0,200,rgb:0,0.6666667,0,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0,102,0,255,rgb:0,0.4,0,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0600：荒地" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{baf78121-9781-4593-aa74-d291389c4fce}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,153,0,200,rgb:1,0.6,0,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,91,0,255,rgb:0.6,0.3568627,0,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0700：建物用地" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{065b98df-ceca-4292-987e-1b263963012f}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,0,0,200,rgb:1,0,0,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,0,0,255,rgb:0.6,0,0,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0701：高層建物" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{cabb18ec-672d-4e28-905f-cb62af2d8c0a}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="179,0,0,200,rgb:0.7019608,0,0,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="107,0,0,255,rgb:0.4196078,0,0,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0702：工場" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{105b7f00-f307-43c8-b494-244346eaea81}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="148,103,189,200,rgb:0.5803922,0.4039216,0.7411765,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="88,61,113,255,rgb:0.345098,0.2392157,0.4431373,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0703：低層建物" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{1093de1a-9642-4a7f-ad80-25563e6a050e}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,127,127,200,rgb:1,0.4980392,0.4980392,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,76,76,255,rgb:0.6,0.2980392,0.2980392,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0704：低層建物（密集地）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{db8e757a-7581-47aa-85b4-bd7e345d12f4}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="227,119,194,200,rgb:0.8901961,0.4666667,0.7607843,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="136,71,116,255,rgb:0.5333333,0.2784314,0.454902,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0901：道路" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{11855bfc-a823-49a4-82b5-33b1d2ea7d3b}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="140,140,140,200,rgb:0.5490196,0.5490196,0.5490196,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="84,84,84,255,rgb:0.3294118,0.3294118,0.3294118,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_0902：鉄道" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{d7da7ed8-4d1c-43be-8614-5237337b8f6a}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="180,180,180,200,rgb:0.7058824,0.7058824,0.7058824,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="108,108,108,255,rgb:0.4235294,0.4235294,0.4235294,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_1000：その他の用地" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{225edc26-387b-4a1c-a473-5f47c7d3b93e}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="200,70,15,200,rgb:0.7843137,0.2745098,0.0588235,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="120,42,9,255,rgb:0.4705882,0.1647059,0.0352941,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_1001：公共施設等用地" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{09d36690-0bba-41e7-a5c2-259d028c8fe0}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="230,126,34,200,rgb:0.9019608,0.4941176,0.1333333,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="138,75,20,255,rgb:0.5411765,0.2941176,0.0784314,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_1002：空地" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{eef640ac-7666-4c42-ace8-88bfd3d623ca}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="210,180,140,200,rgb:0.8235294,0.7058824,0.5490196,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="126,108,84,255,rgb:0.4941176,0.4235294,0.3294118,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_1003：公園・緑地" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{953a2165-3c71-4eae-9e62-1cfcb1560bd2}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="126,200,80,200,rgb:0.4941176,0.7843137,0.3137255,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="75,120,48,255,rgb:0.2941176,0.4705882,0.1882353,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_1100：河川地及び湖沼" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{a2d4310e-d3dd-45d3-b623-e3f39a9df4e9}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="0,0,255,200,rgb:0,0,1,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0,0,153,255,rgb:0,0,0.6,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_1400：海浜" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{078caade-ac5c-4d4c-aab0-61f44ffda8f1}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,255,153,200,rgb:1,1,0.6,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,153,91,255,rgb:0.6,0.6,0.3568627,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_1500：海水域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{2fb2b994-19a3-4fec-8263-f787bb720bec}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="0,204,255,200,rgb:0,0.8,1,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0,122,153,255,rgb:0,0.4784314,0.6,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_土地利用種別_1600：ゴルフ場" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,土地利用種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{1fad6f27-8bc5-4b6a-9ba8-d5b8b00add59}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="0,255,0,200,rgb:0,1,0,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="0,153,0,255,rgb:0,0.6,0,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_都市地域範囲_0：都市地域外" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,都市地域範囲">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{a5e8cc75-5822-4f2e-893f-5676b2871863}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="217,217,217,200,rgb:0.8509804,0.8509804,0.8509804,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,130,130,255,rgb:0.5098039,0.5098039,0.5098039,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_L03-b-c_土地利用詳細メッシュ_都市地域範囲_1：都市地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,L03-b-c 土地利用詳細メッシュ,都市地域範囲">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{ad7b82a9-7781-454e-844b-eaba97ef67cb}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="51,160,44,200,rgb:0.2,0.627451,0.172549,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="30,96,26,255,rgb:0.1176471,0.3764706,0.1019608,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

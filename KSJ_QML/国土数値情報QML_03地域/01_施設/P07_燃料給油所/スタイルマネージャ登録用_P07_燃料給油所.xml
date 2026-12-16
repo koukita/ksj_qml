@@ -1,0 +1,49 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol name="KSJ_P07_燃料給油所_店舗分類コード_1：SS（ガソリンスタンド）" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P07 燃料給油所,店舗分類コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1cf43048-b726-4096-bccf-4350458cb0c3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

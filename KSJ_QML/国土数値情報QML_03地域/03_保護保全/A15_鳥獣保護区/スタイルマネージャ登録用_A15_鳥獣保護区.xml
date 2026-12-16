@@ -1,0 +1,1591 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol name="KSJ_A15_鳥獣保護区_保護区分_1：鳥獣保護区" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,保護区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{47f28cef-f52c-4d88-9f50-55901e5046c5}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="49,163,84,200,rgb:0.1921569,0.6392157,0.3294118,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="29,97,50,255,rgb:0.1137255,0.3803922,0.1960784,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_保護区分_2：特別保護地区" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,保護区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{667cc945-0279-4c6f-a57a-42f3f2f28620}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="0,109,44,200,rgb:0,0.427451,0.172549,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="0,65,26,255,rgb:0,0.254902,0.1019608,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_保護区分_3：休猟区" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,保護区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{87cbf0e7-478f-43ce-9793-29daefa2026d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="254,153,41,200,rgb:0.9960784,0.6,0.1607843,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="152,91,24,255,rgb:0.5960784,0.3568627,0.0941176,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_保護区分_4：特例休猟区" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,保護区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{1b88c6fa-22c4-4ef9-b0fb-671c580b549d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="254,196,79,200,rgb:0.9960784,0.7686275,0.3098039,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="152,117,47,255,rgb:0.5960784,0.4588235,0.1843137,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_01：北海道" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{3642d4cd-5fb8-4c72-b62e-ca4c98501391}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="58,126,155,200,rgb:0.227451,0.4941176,0.6078431,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="34,75,93,255,rgb:0.1333333,0.2941176,0.3647059,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_02：青森県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{b39c6e63-b852-4b30-9bfc-0f0c861a4441}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="174,45,225,200,rgb:0.6823529,0.1764706,0.8823529,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="104,27,135,255,rgb:0.4078431,0.1058824,0.5294118,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_03：岩手県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{e95089ca-df89-4e63-b0d9-30a4f1d7f25f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="218,122,108,200,rgb:0.854902,0.4784314,0.4235294,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="130,73,64,255,rgb:0.5098039,0.2862745,0.2509804,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_04：宮城県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{45cf9682-88e0-4e4d-87c7-fb90e987e2ed}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="102,155,58,200,rgb:0.4,0.6078431,0.227451,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="61,93,34,255,rgb:0.2392157,0.3647059,0.1333333,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_05：秋田県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{9d974fde-61fa-496e-902b-4ddbb822a562}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="45,225,218,200,rgb:0.1764706,0.8823529,0.854902,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="27,135,130,255,rgb:0.1058824,0.5294118,0.5098039,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_06：山形県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{8c147082-2389-4d5f-8b3d-26920e83d0e9}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="150,108,218,200,rgb:0.5882353,0.4235294,0.854902,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="90,64,130,255,rgb:0.3529412,0.2509804,0.5098039,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_07：福島県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{65e63832-d085-4fa7-9a57-1d9c07570e6f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="155,58,78,200,rgb:0.6078431,0.227451,0.3058824,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="93,34,46,255,rgb:0.3647059,0.1333333,0.1803922,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_08：茨城県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{0b45b401-be19-4b95-86ea-33ff65ab7d44}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="186,225,45,200,rgb:0.7294118,0.8823529,0.1764706,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="111,135,27,255,rgb:0.4352941,0.5294118,0.1058824,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_09：栃木県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{d32212a2-70fc-4e4e-82b1-8484d5a77d9b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="108,218,177,200,rgb:0.4235294,0.854902,0.6941176,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="64,130,106,255,rgb:0.2509804,0.5098039,0.4156863,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_10：群馬県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{9a0711b0-3ae6-45eb-95ad-709768de25d0}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="63,58,155,200,rgb:0.2470588,0.227451,0.6078431,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="37,34,93,255,rgb:0.145098,0.1333333,0.3647059,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_11：埼玉県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{a83d5fab-30a9-4da9-96e7-04d59e647510}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="225,45,141,200,rgb:0.8823529,0.1764706,0.5529412,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="135,27,84,255,rgb:0.5294118,0.1058824,0.3294118,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_12：千葉県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{4a18a5d4-36a7-4e94-afba-1078936faed2}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="218,205,108,200,rgb:0.854902,0.8039216,0.4235294,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="130,123,64,255,rgb:0.5098039,0.4823529,0.2509804,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_13：東京都" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{c040a835-f7a0-4ce9-bad4-3ae142c4ef38}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="58,155,87,200,rgb:0.227451,0.6078431,0.3411765,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="34,93,52,255,rgb:0.1333333,0.3647059,0.2039216,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_14：神奈川県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{f382b6d9-5b9e-4dfc-898f-2963870fbad2}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="45,96,225,200,rgb:0.1764706,0.3764706,0.8823529,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="27,57,135,255,rgb:0.1058824,0.2235294,0.5294118,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_15：新潟県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{9523791e-e683-46ac-b8c8-313890d05c2b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="218,108,203,200,rgb:0.854902,0.4235294,0.7960784,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="130,64,121,255,rgb:0.5098039,0.2509804,0.4745098,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_16：富山県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{0489c4f0-4a8c-4374-b096-32331d60fdaf}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="155,111,58,200,rgb:0.6078431,0.4352941,0.227451,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="93,66,34,255,rgb:0.3647059,0.2588235,0.1333333,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_17：石川県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{4b85c1cb-543f-401c-a954-08fa8ac61359}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="51,225,45,200,rgb:0.2,0.8823529,0.1764706,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="30,135,27,255,rgb:0.1176471,0.5294118,0.1058824,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_18：福井県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{710913e3-d684-4bfa-8d9a-9730b4e4d01c}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="108,176,218,200,rgb:0.4235294,0.6901961,0.854902,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="64,105,130,255,rgb:0.2509804,0.4117647,0.5098039,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_19：山梨県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{70976ae9-724e-4a26-8ed7-a88a30514ed9}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="135,58,155,200,rgb:0.5294118,0.227451,0.6078431,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="81,34,93,255,rgb:0.3176471,0.1333333,0.3647059,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_20：長野県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{c8dc82fb-428c-4945-855a-f3ad1ba55d63}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="225,83,45,200,rgb:0.8823529,0.3254902,0.1764706,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="135,49,27,255,rgb:0.5294118,0.1921569,0.1058824,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_21：岐阜県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{3a981df4-6f9f-4a0b-b7f8-59d40dbdadde}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="149,218,108,200,rgb:0.5843137,0.854902,0.4235294,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="89,130,64,255,rgb:0.3490196,0.5098039,0.2509804,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_22：静岡県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{fa4aff78-5aa0-451c-87c3-6fdb956d3691}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="58,150,155,200,rgb:0.227451,0.5882353,0.6078431,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="34,90,93,255,rgb:0.1333333,0.3529412,0.3647059,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_23：愛知県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{3aa7524f-8b92-4a53-9dc8-e97c959aa62a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="128,45,225,200,rgb:0.5019608,0.1764706,0.8823529,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="76,27,135,255,rgb:0.2980392,0.1058824,0.5294118,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_24：三重県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{2cc12c99-8516-4ddd-8011-3bcff661f1b2}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="218,108,121,200,rgb:0.854902,0.4235294,0.4745098,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="130,64,72,255,rgb:0.5098039,0.2509804,0.2823529,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_25：滋賀県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{a0f804d3-788a-4284-9374-8066276347bb}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="217,218,108,200,rgb:0.8509804,0.854902,0.4235294,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="130,130,64,255,rgb:0.5098039,0.5098039,0.2509804,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_26：京都府" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{1bf9db5b-6919-468e-817b-628a062acf04}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="58,155,99,200,rgb:0.227451,0.6078431,0.3882353,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="34,93,59,255,rgb:0.1333333,0.3647059,0.2313725,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_27：大阪府" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{abe2d514-1f20-46da-ae58-3f6783a4fba2}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="45,73,225,200,rgb:0.1764706,0.2862745,0.8823529,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="27,43,135,255,rgb:0.1058824,0.1686275,0.5294118,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_28：兵庫県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{2382a440-8201-41e3-b8df-d3194b634323}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="218,108,189,200,rgb:0.854902,0.4235294,0.7411765,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="130,64,113,255,rgb:0.5098039,0.2509804,0.4431373,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_29：奈良県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{5e992857-4582-457a-9858-9b36ddcd21df}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="155,123,58,200,rgb:0.6078431,0.4823529,0.227451,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="93,73,34,255,rgb:0.3647059,0.2862745,0.1333333,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_30：和歌山県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{036c8733-b788-4313-87b8-540d3da72c8c}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="45,225,61,200,rgb:0.1764706,0.8823529,0.2392157,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="27,135,36,255,rgb:0.1058824,0.5294118,0.1411765,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_31：鳥取県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{2df73a43-54d7-4302-836b-cea204be7cdb}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="108,162,218,200,rgb:0.4235294,0.6352941,0.854902,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="64,97,130,255,rgb:0.2509804,0.3803922,0.5098039,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_32：島根県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{9b90b012-baf4-4989-967f-5522dc751724}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="147,58,155,200,rgb:0.5764706,0.227451,0.6078431,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="88,34,93,255,rgb:0.345098,0.1333333,0.3647059,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_33：岡山県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{23ac3bf8-dd6b-4e4a-85b0-f2c00051f6fe}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="225,106,45,200,rgb:0.8823529,0.4156863,0.1764706,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="135,63,27,255,rgb:0.5294118,0.2470588,0.1058824,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_34：広島県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{1140ff68-eac2-4014-9886-3519a7239617}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="135,218,108,200,rgb:0.5294118,0.854902,0.4235294,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="81,130,64,255,rgb:0.3176471,0.5098039,0.2509804,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_35：山口県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{040ab0fa-fd6f-4e3b-a876-e66a1c19c96f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="58,138,155,200,rgb:0.227451,0.5411765,0.6078431,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="34,82,93,255,rgb:0.1333333,0.3215686,0.3647059,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_36：徳島県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{5d113c5f-8659-4300-aa26-367b5ece87b9}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="151,45,225,200,rgb:0.5921569,0.1764706,0.8823529,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="90,27,135,255,rgb:0.3529412,0.1058824,0.5294118,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_37：香川県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{ba623aa5-5b43-4144-90c8-5358f59ed893}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="218,108,108,200,rgb:0.854902,0.4235294,0.4235294,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="130,64,64,255,rgb:0.5098039,0.2509804,0.2509804,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_38：愛媛県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{f6d44717-3076-4cd0-b230-acd62395066b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="114,155,58,200,rgb:0.4470588,0.6078431,0.227451,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="68,93,34,255,rgb:0.2666667,0.3647059,0.1333333,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_39：高知県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{841ed1ae-2d30-46af-98c7-4eb7178338a3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="45,225,195,200,rgb:0.1764706,0.8823529,0.7647059,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="27,135,117,255,rgb:0.1058824,0.5294118,0.4588235,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_40：福岡県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{8fa33d9e-80a4-49c8-a808-3f28e4a14324}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="136,108,218,200,rgb:0.5333333,0.4235294,0.854902,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="81,64,130,255,rgb:0.3176471,0.2509804,0.5098039,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_41：佐賀県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{bb07c0a8-1175-4fa6-a4ed-598cacbe5b80}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="155,58,90,200,rgb:0.6078431,0.227451,0.3529412,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="93,34,54,255,rgb:0.3647059,0.1333333,0.2117647,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_42：長崎県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{77261f63-c416-4955-b684-6ebbe0b465af}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="209,225,45,200,rgb:0.8196078,0.8823529,0.1764706,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="125,135,27,255,rgb:0.4901961,0.5294118,0.1058824,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_43：熊本県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{29776ef5-c7a1-485d-a598-6795495715a6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="108,218,163,200,rgb:0.4235294,0.854902,0.6392157,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="64,130,97,255,rgb:0.2509804,0.5098039,0.3803922,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_44：大分県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{dd4970df-7775-4b1c-a41c-b9f0ba1a775b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="58,66,155,200,rgb:0.227451,0.2588235,0.6078431,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="34,39,93,255,rgb:0.1333333,0.1529412,0.3647059,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_45：宮崎県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{1def5d01-1eb6-485f-9d90-738c66a499ec}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="225,45,164,200,rgb:0.8823529,0.1764706,0.6431373,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="135,27,98,255,rgb:0.5294118,0.1058824,0.3843137,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_46：鹿児島県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{e3df579a-7c11-485f-bb5d-007bb7ccc4b4}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="218,191,108,200,rgb:0.854902,0.7490196,0.4235294,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="130,114,64,255,rgb:0.5098039,0.4470588,0.2509804,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_A15_鳥獣保護区_都道府県コード_47：沖縄県" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,A15 鳥獣保護区,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{e88f3ee0-387f-4da7-a3d2-5b9842dbe3b0}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="58,155,75,200,rgb:0.227451,0.6078431,0.2941176,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="34,93,45,255,rgb:0.1333333,0.3647059,0.1764706,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

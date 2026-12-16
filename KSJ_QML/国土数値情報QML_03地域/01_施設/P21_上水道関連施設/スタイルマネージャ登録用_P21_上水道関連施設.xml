@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol name="KSJ_P21_上水道関連施設_種別_1：上水道" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P21 上水道関連施設,種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{504d714b-f1f3-4108-8dcc-40d2c26dc8ad}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P21_上水道関連施設_種別_2：簡易水道（公営）" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P21 上水道関連施設,種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{5cf17fa8-d58e-4ad7-b9ae-e468ffa52d6c}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P21_上水道関連施設_種別_3：簡易水道（非公営）" force_rhr="0" frame_rate="10" type="fill" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P21 上水道関連施設,種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleFill" enabled="1" id="{b960d99e-0982-4e6f-a350-2fc9106a3388}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" name="border_width_map_unit_scale" type="QString" />
+          <Option value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" name="color" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.26" name="outline_width" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="solid" name="style" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

@@ -1,0 +1,258 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="fill" name="KSJ_A18s-a_半島振興対策実施地域統計情報_人口・世帯数（01）_半島振興対策実施地域_指定状況コード_1：指定中" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A18s-a 半島振興対策実施地域統計情報,半島振興対策実施地域_指定状況コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a1ebe9bb-e1f5-434e-ba7c-b849bf7fc005}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="49,163,84,200,rgb:0.1921569,0.6392157,0.3294118,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="29,97,50,255,rgb:0.1137255,0.3803922,0.1960784,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A18s-a_半島振興対策実施地域統計情報_人口・世帯数（01）_半島振興対策実施地域_指定状況コード_2：解除済" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A18s-a 半島振興対策実施地域統計情報,半島振興対策実施地域_指定状況コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{17d287ba-129c-4649-b03a-3fac9517774e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="189,189,189,200,rgb:0.7411765,0.7411765,0.7411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="113,113,113,255,rgb:0.4431373,0.4431373,0.4431373,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A18s-a_半島振興対策実施地域統計情報_人口・世帯数（01）_半島振興対策実施地域_指定状況コード_3：将来指定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A18s-a 半島振興対策実施地域統計情報,半島振興対策実施地域_指定状況コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{da818cea-f938-4d8a-b020-a07c7b99bd57}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="49,130,189,200,rgb:0.1921569,0.5098039,0.7411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="29,78,113,255,rgb:0.1137255,0.3058824,0.4431373,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A18s-a_半島振興対策実施地域統計情報_人口・世帯数（01）_半島振興対策実施地域_指定状況コード_9：混在（指定地域版）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A18s-a 半島振興対策実施地域統計情報,半島振興対策実施地域_指定状況コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e8f0686e-1562-42e6-8d2e-cc644db5e430}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="254,153,41,200,rgb:0.9960784,0.6,0.1607843,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="152,91,24,255,rgb:0.5960784,0.3568627,0.0941176,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A18s-a_半島振興対策実施地域統計情報_産業（02）_半島振興対策実施地域_指定状況コード_1：指定中" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A18s-a 半島振興対策実施地域統計情報,半島振興対策実施地域_指定状況コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{3a6cfdc9-d351-4958-852c-43c6e3dad880}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="49,163,84,200,rgb:0.1921569,0.6392157,0.3294118,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="29,97,50,255,rgb:0.1137255,0.3803922,0.1960784,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A18s-a_半島振興対策実施地域統計情報_産業（02）_半島振興対策実施地域_指定状況コード_2：解除済" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A18s-a 半島振興対策実施地域統計情報,半島振興対策実施地域_指定状況コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{598ee0eb-1da6-47bd-96ad-505cc5e1b91c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="189,189,189,200,rgb:0.7411765,0.7411765,0.7411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="113,113,113,255,rgb:0.4431373,0.4431373,0.4431373,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A18s-a_半島振興対策実施地域統計情報_産業（02）_半島振興対策実施地域_指定状況コード_3：将来指定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A18s-a 半島振興対策実施地域統計情報,半島振興対策実施地域_指定状況コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e2826891-8b42-4c5f-b8d9-cbe5c2b6bde9}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="49,130,189,200,rgb:0.1921569,0.5098039,0.7411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="29,78,113,255,rgb:0.1137255,0.3058824,0.4431373,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A18s-a_半島振興対策実施地域統計情報_産業（02）_半島振興対策実施地域_指定状況コード_9：混在（指定地域版）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A18s-a 半島振興対策実施地域統計情報,半島振興対策実施地域_指定状況コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f891b5cf-fd2f-4ecf-b216-5b27044b83a8}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="254,153,41,200,rgb:0.9960784,0.6,0.1607843,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="152,91,24,255,rgb:0.5960784,0.3568627,0.0941176,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

@@ -1,0 +1,1414 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol name="KSJ_P35_道の駅_ATMの有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,ATMの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{7e957d31-e95a-408e-bf1d-a416be0248ad}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_ATMの有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,ATMの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f17e639f-1035-496c-bb58-32e9cd395251}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_EV充電施設の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,EV充電施設の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f4f922dd-785e-4efa-8f74-92a1aabfcc7b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_EV充電施設の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,EV充電施設の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{edcb32ff-56de-4cd2-a59c-b977c9c2d357}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_ガソリンスタンドの有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,ガソリンスタンドの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d2e4b503-db2a-474c-869e-9fe001fa7a95}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_ガソリンスタンドの有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,ガソリンスタンドの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{b905b79f-d3c2-45e6-acc4-752a0227a56a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_キャンプ場等の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,キャンプ場等の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f8228f46-e094-4572-808c-79d810175120}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_キャンプ場等の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,キャンプ場等の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{3f2c7360-f555-409f-a22b-3ad92ac14a99}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_シャワーの有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,シャワーの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{5c7a5595-191b-4cdf-aa4e-99e42c27cdd3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_シャワーの有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,シャワーの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{998023ce-8059-442a-99a4-68b1a4e15594}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_ショップの有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,ショップの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{13e30352-1777-42bd-87f5-1f6f424c35f4}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_ショップの有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,ショップの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{337ed2b5-1c38-424d-9685-4f70b6b9f3e7}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_ベビーベッドの有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,ベビーベッドの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{77d8177e-cf18-4b0c-aece-32e18753d7c8}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_ベビーベッドの有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,ベビーベッドの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{b965b8e6-223c-4d8b-bd4a-ee1b076e99b8}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_レストランの有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,レストランの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{63e53a19-fa0c-4379-9838-b779771912ce}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_レストランの有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,レストランの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{6952e592-cb50-4343-b8e6-0a6bc56fc3e6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_体験施設の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,体験施設の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{9c71e107-8550-4017-8235-f6ef143045df}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_体験施設の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,体験施設の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{5ea6caa3-65f3-40fc-a568-5ea39fb59d11}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_公園の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,公園の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{8f557fcd-f7c2-4f0e-b3d0-2b2dd7597ab1}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_公園の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,公園の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d857d624-92ac-479a-8beb-b671cc47e965}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_宿泊施設の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,宿泊施設の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f3aaa6db-0931-4532-9e28-725a4e4b29d3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_宿泊施設の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,宿泊施設の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{e2b9260a-773e-4306-8991-a4b73f4b19fd}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_展望台の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,展望台の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d79aa785-33f3-43b8-b9a0-e9eed8aa14fc}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_展望台の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,展望台の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{e6eef8d5-2c06-4027-b7f3-ea83703e6c6d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_温泉施設の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,温泉施設の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d69864ae-cf5b-4ef7-b8a8-60483b812b4d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_温泉施設の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,温泉施設の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1844a77b-3a8a-4bf9-9a9e-ad7781c3f90b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_無線LANの有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,無線LANの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{48adb1d4-c801-4cba-abc3-59d80cfe4dbd}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_無線LANの有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,無線LANの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{52691ec5-775f-4e12-8bfe-967984b5f6a1}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_美術館・博物館の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,美術館・博物館の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{8bd00ad0-1fe9-4b12-b538-5e29e12a1eee}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_美術館・博物館の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,美術館・博物館の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{2adb562e-13a0-4a35-9c78-196f178b120f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_観光案内の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,観光案内の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{9d6d7663-630e-485e-861d-9750e85394e4}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_観光案内の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,観光案内の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{70381d8e-3746-4aac-81f4-3d94540d3c9a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_身障者トイレの有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,身障者トイレの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f8ff2b78-bc2b-42e5-ade1-9218fb41b8e1}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_身障者トイレの有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,身障者トイレの有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{ddc467b5-b38b-4b47-ac9a-a9cb2fbc2747}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_軽食・喫茶の有無_1：あり" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,軽食・喫茶の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{eb95ae80-0bf6-4108-86df-7820b034b1c1}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,160,44,255,rgb:0.2,0.627451,0.172549,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P35_道の駅_軽食・喫茶の有無_2：なし" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P35 道の駅,軽食・喫茶の有無">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{e270bd5a-018b-4872-a005-413bdc567044}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="189,189,189,255,rgb:0.7411765,0.7411765,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

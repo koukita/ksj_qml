@@ -1,0 +1,1653 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_指定主体区分_A：都道府県（B、Cを除く）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,指定主体区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1f5cf31d-2a5e-4b1f-9cd8-f0ad4eef1542}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_指定主体区分_B：政令指定都市" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,指定主体区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{62aa66d4-0155-40a5-a9f8-b56cb0b4f47d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_指定主体区分_C：中核市" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,指定主体区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1e3618ca-966e-4495-98f0-793174275e70}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_規制区域区分_1：宅地造成等工事規制区域" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,規制区域区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f24c297a-c352-4237-82f3-9a11fa47cbfd}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_規制区域区分_2：特定盛土等規制区域" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,規制区域区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{009c9580-5187-47a0-a481-ae4211085ab1}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_規制区域区分_9：記載なし" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,規制区域区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0101ec92-b5b3-4458-9de2-be3d3e2f6253}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_01：北海道" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f58422ec-a99f-4762-8aa4-890ee6ae0a51}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,126,155,200,rgb:0.227451,0.4941176,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,75,93,255,rgb:0.1333333,0.2941176,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_02：青森県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{4a986e4a-4428-420d-b24a-2239ca81ba2a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="217,218,108,200,rgb:0.8509804,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,130,64,255,rgb:0.5098039,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_03：岩手県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f4b43b7f-ae5e-44cd-ba4d-ef00fb52554e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="174,45,225,200,rgb:0.6823529,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="104,27,135,255,rgb:0.4078431,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_04：宮城県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6c3b9896-4d3c-4e4d-a89e-f2a73acf231e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,99,200,rgb:0.227451,0.6078431,0.3882353,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,59,255,rgb:0.1333333,0.3647059,0.2313725,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_05：秋田県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d761ecab-7c3a-493f-8f55-568ac2188023}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,122,108,200,rgb:0.854902,0.4784314,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,73,64,255,rgb:0.5098039,0.2862745,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_06：山形県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e48b5d78-8975-4f98-b6db-908ff53c279e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,73,225,200,rgb:0.1764706,0.2862745,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,43,135,255,rgb:0.1058824,0.1686275,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_07：福島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{04579fe2-4df8-4d0d-9c3c-aca94eb8c894}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="102,155,58,200,rgb:0.4,0.6078431,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="61,93,34,255,rgb:0.2392157,0.3647059,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_08：茨城県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{32c8c2fe-4e77-4d9b-915d-70feb3fca0fa}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,189,200,rgb:0.854902,0.4235294,0.7411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,113,255,rgb:0.5098039,0.2509804,0.4431373,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_09：栃木県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f3d2db69-d4bc-44e5-b408-08ea7f8b6366}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,218,200,rgb:0.1764706,0.8823529,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,130,255,rgb:0.1058824,0.5294118,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_10：群馬県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d464a080-87aa-4136-b843-9cc550bff2dd}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,123,58,200,rgb:0.6078431,0.4823529,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,73,34,255,rgb:0.3647059,0.2862745,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_11：埼玉県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{7db08678-e3be-430e-a9c1-65f323aaca73}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="150,108,218,200,rgb:0.5882353,0.4235294,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="90,64,130,255,rgb:0.3529412,0.2509804,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_12：千葉県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{cb5067e9-b5b1-4185-8cbd-afaa1fab1611}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,61,200,rgb:0.1764706,0.8823529,0.2392157,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,36,255,rgb:0.1058824,0.5294118,0.1411765,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_13：東京都" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{66d7ea9f-eeaf-4727-9c58-9a57946deabe}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,58,78,200,rgb:0.6078431,0.227451,0.3058824,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,34,46,255,rgb:0.3647059,0.1333333,0.1803922,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_14：神奈川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{737a1561-3e00-469c-b621-c7a0b27e4c42}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,162,218,200,rgb:0.4235294,0.6352941,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,97,130,255,rgb:0.2509804,0.3803922,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_15：新潟県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a8f61585-e5d2-47b2-a58c-a0663080cdf7}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="186,225,45,200,rgb:0.7294118,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="111,135,27,255,rgb:0.4352941,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_16：富山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{7e9006d8-f62a-4341-a142-1a0da912b418}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="147,58,155,200,rgb:0.5764706,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="88,34,93,255,rgb:0.345098,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_17：石川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{344f7cd5-5841-4a2f-b816-1bbae478b46f}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,218,177,200,rgb:0.4235294,0.854902,0.6941176,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,130,106,255,rgb:0.2509804,0.5098039,0.4156863,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_18：福井県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{bf2dd309-c6cf-4013-aee0-7e850b7d7624}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,106,45,200,rgb:0.8823529,0.4156863,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,63,27,255,rgb:0.5294118,0.2470588,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_19：山梨県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5a59625f-d663-4fd9-8675-2afcf649be59}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="63,58,155,200,rgb:0.2470588,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="37,34,93,255,rgb:0.145098,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_20：長野県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{35f83382-5a5c-42bb-ba6c-a8bd3ca88887}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="135,218,108,200,rgb:0.5294118,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,130,64,255,rgb:0.3176471,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_21：岐阜県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{33a1e5a5-2487-432b-b819-f538037bd6a7}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,45,141,200,rgb:0.8823529,0.1764706,0.5529412,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,27,84,255,rgb:0.5294118,0.1058824,0.3294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_22：静岡県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{3d6eb70a-af76-48aa-981c-4d630e0d426b}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,138,155,200,rgb:0.227451,0.5411765,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,82,93,255,rgb:0.1333333,0.3215686,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_23：愛知県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{027d1d5e-5fa3-41e4-8bac-9e23d232d985}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,205,108,200,rgb:0.854902,0.8039216,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,123,64,255,rgb:0.5098039,0.4823529,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_24：三重県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{caf139cb-41b1-4cb4-b02e-db13ca757c83}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="151,45,225,200,rgb:0.5921569,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="90,27,135,255,rgb:0.3529412,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_25：滋賀県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d5c5b586-80a2-4b4e-a2ba-f8c15aa0f805}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,87,200,rgb:0.227451,0.6078431,0.3411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,52,255,rgb:0.1333333,0.3647059,0.2039216,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_26：京都府" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0af5fc3e-9a0f-4606-9299-dc789141572c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,108,200,rgb:0.854902,0.4235294,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,64,255,rgb:0.5098039,0.2509804,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_27：大阪府" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e35dd1ca-0e52-4e8f-ae0d-5101aa1eb952}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,96,225,200,rgb:0.1764706,0.3764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,57,135,255,rgb:0.1058824,0.2235294,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_28：兵庫県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{80b85aff-cc12-4b87-9d7e-c5e7fa4c03ce}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="114,155,58,200,rgb:0.4470588,0.6078431,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="68,93,34,255,rgb:0.2666667,0.3647059,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_29：奈良県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{57af7664-b3e2-4b27-a4dc-8327024d8929}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,203,200,rgb:0.854902,0.4235294,0.7960784,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,121,255,rgb:0.5098039,0.2509804,0.4745098,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_30：和歌山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{42bb0e56-da5b-4edf-9e9a-c7aa20b2b80c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,195,200,rgb:0.1764706,0.8823529,0.7647059,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,117,255,rgb:0.1058824,0.5294118,0.4588235,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_31：鳥取県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5717379c-9e47-44a7-8521-5b61bda66681}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,111,58,200,rgb:0.6078431,0.4352941,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,66,34,255,rgb:0.3647059,0.2588235,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_32：島根県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e09de01e-c56b-493b-a12c-0cd3de93be57}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="136,108,218,200,rgb:0.5333333,0.4235294,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,64,130,255,rgb:0.3176471,0.2509804,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_33：岡山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{23886b18-2fa3-4896-808f-4aad909be87a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="51,225,45,200,rgb:0.2,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="30,135,27,255,rgb:0.1176471,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_34：広島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{3b7c0af7-0a66-40c4-8aee-ac9d4a3df209}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,58,90,200,rgb:0.6078431,0.227451,0.3529412,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,34,54,255,rgb:0.3647059,0.1333333,0.2117647,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_35：山口県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{17f0491a-a987-4d67-a480-759bdc60d1aa}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,176,218,200,rgb:0.4235294,0.6901961,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,105,130,255,rgb:0.2509804,0.4117647,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_36：徳島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1f36a8cc-4fe1-4404-a7ba-871f398d72a7}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="209,225,45,200,rgb:0.8196078,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="125,135,27,255,rgb:0.4901961,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_37：香川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{202481cc-19af-4562-86ef-610ff8cd79ef}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="135,58,155,200,rgb:0.5294118,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,34,93,255,rgb:0.3176471,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_38：愛媛県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e482d98f-bfc3-47ff-94e7-a81d2dbfb1a2}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,218,163,200,rgb:0.4235294,0.854902,0.6392157,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,130,97,255,rgb:0.2509804,0.5098039,0.3803922,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_39：高知県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{36423a06-6191-4952-b90b-abe3391d9137}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,83,45,200,rgb:0.8823529,0.3254902,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,49,27,255,rgb:0.5294118,0.1921569,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_40：福岡県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d06904a4-99be-4d92-b44f-ebbb4e8356ac}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,66,155,200,rgb:0.227451,0.2588235,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,39,93,255,rgb:0.1333333,0.1529412,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_41：佐賀県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e0320bd6-fbe5-44d0-b46c-47c0e1e3d023}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="149,218,108,200,rgb:0.5843137,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="89,130,64,255,rgb:0.3490196,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_42：長崎県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{80e16bbb-738f-410a-81d0-3b45774beac7}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,45,164,200,rgb:0.8823529,0.1764706,0.6431373,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,27,98,255,rgb:0.5294118,0.1058824,0.3843137,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_43：熊本県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b4ad6ca3-7de6-44fa-bde1-a88a29b3bb60}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,150,155,200,rgb:0.227451,0.5882353,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,90,93,255,rgb:0.1333333,0.3529412,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_44：大分県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{bae3c1d6-42c5-4240-b940-1a6db4c4ae33}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,191,108,200,rgb:0.854902,0.7490196,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,114,64,255,rgb:0.5098039,0.4470588,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_45：宮崎県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2b4c88f7-1788-4935-8ea3-f69219647362}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="128,45,225,200,rgb:0.5019608,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="76,27,135,255,rgb:0.2980392,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_46：鹿児島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f2b77d72-c0ee-429f-a7e6-956ab05eb830}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,75,200,rgb:0.227451,0.6078431,0.2941176,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,45,255,rgb:0.1333333,0.3647059,0.1764706,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A56_宅地造成等工事規制区域・特定盛土等規制区域_都道府県コード_47：沖縄県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A56 宅地造成等工事規制区域・特定盛土等規制区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5f0aa20d-b473-4555-b8e3-56f2f6797908}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,121,200,rgb:0.854902,0.4235294,0.4745098,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,72,255,rgb:0.5098039,0.2509804,0.2823529,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

@@ -1,0 +1,673 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_10：緩衝緑地" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{846d8b01-1549-4cf4-a4f4-454659b24691}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="186,176,172,255,rgb:0.7294118,0.6901961,0.6745098,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_11：都市緑地" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6fee7ba7-7797-4cda-bc6f-8eff96eb421d}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="31,119,180,255,rgb:0.1215686,0.4666667,0.7058824,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_12：緑道" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c5792f44-ed13-4708-8853-ab66854f9f53}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="148,103,189,255,rgb:0.5803922,0.4039216,0.7411765,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_13：都市林" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1b7043c6-6e76-456a-869c-a072dfc3ade1}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="140,86,75,255,rgb:0.5490196,0.3372549,0.2941176,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_14：広場公園" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b9069d38-d29f-49b8-bd09-e4908cabec85}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="227,119,194,255,rgb:0.8901961,0.4666667,0.7607843,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_1：街区公園" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e034bd17-ac92-43c5-969c-5d2cb058c636}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_2：近隣公園" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{95747bae-d18d-4491-88cf-58e4aef922e4}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_3：地区公園（カントリーパーク）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a5af341d-e282-4ef6-8679-f40f1d01be4f}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_4：総合公園" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0b1e6519-d0d2-4418-9a11-e690229d4d7e}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_5：運動公園" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{07650604-34a4-4a5f-8b42-ef31413a360e}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_6：広域公園" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{54cc0814-0dac-49a4-a615-9cc39f04f960}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_7：レクリエーション都市" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{15693478-5897-4024-b6d7-706103e9052d}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="176,122,161,255,rgb:0.6901961,0.4784314,0.6313725,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_8：国営公園" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ee394e10-2f9f-4e4a-b71d-a675a593e8f2}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="255,157,167,255,rgb:1,0.6156863,0.654902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_公園種別_9：特殊公園（風致公園、動植物公園、歴史公園、墓園）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,公園種別">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{32d4a2cc-794e-48e7-9d46-917d122ce37e}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="156,117,95,255,rgb:0.6117647,0.4588235,0.372549,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_都市計画決定_0：未確認" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,都市計画決定">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{757a7b94-a02b-485d-b63a-80445b80d259}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_都市計画決定_1：決定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,都市計画決定">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{773fda62-8ae5-4b49-8fc5-5ebc4c95dd5f}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P13_都市公園_都市計画決定_2：未決定" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P13 都市公園,都市計画決定">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{fda418eb-cc1d-407d-9426-5c86904b510d}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

@@ -1,0 +1,103 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="fill" name="KSJ_A17_過疎地域_過疎区分コード_01：過疎市町村" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A17 過疎地域,過疎区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2f06dac5-73d8-442a-a9a9-15bc1e4a10eb}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A17_過疎地域_過疎区分コード_02：過疎地域とみなされる市町村" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A17 過疎地域,過疎区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f6f40d0d-416d-4808-867d-c06ce74a06a3}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A17_過疎地域_過疎区分コード_03：過疎地域とみなされる区域" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A17 過疎地域,過疎区分コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6f51fc0e-857b-4076-bd75-9097fe91ee6e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

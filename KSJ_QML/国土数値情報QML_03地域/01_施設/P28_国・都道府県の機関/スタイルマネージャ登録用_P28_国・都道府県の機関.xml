@@ -1,0 +1,2506 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_03001：美術館" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{68397636-af20-4f4a-82bb-7db9f446b180}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,126,155,255,rgb:0.227451,0.4941176,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_03002：資料館，記念館，博物館，科学館" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{b2232590-9dd4-4179-85b8-4064aee173b5}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="217,218,108,255,rgb:0.8509804,0.854902,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_03003：図書館" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{8987fc85-790b-4bb3-a1fb-90990720abc9}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="174,45,225,255,rgb:0.6823529,0.1764706,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_03004：水族館" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c0c7c018-af96-4e24-908c-a4ae5a88ae54}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,155,99,255,rgb:0.227451,0.6078431,0.3882353,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_03005：動植物園" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{0e42bc65-ade7-4a05-a7c9-b582dce12578}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,122,108,255,rgb:0.854902,0.4784314,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_09001：公共企業体・政府関係機関" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c59d3f8f-1619-4963-9804-b3e5ac962b3f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,73,225,255,rgb:0.1764706,0.2862745,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_09002：独立行政法人・大学共同利用機関法人" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{0728d289-053a-4394-aced-dce60a7f4f1b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="102,155,58,255,rgb:0.4,0.6078431,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11100：国会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{91df7cf8-da9a-4163-9523-b83762a319ee}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,189,255,rgb:0.854902,0.4235294,0.7411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11101：会計検査院" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c9fd8145-a95a-41d1-865b-8d255d2b55b5}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,225,218,255,rgb:0.1764706,0.8823529,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11102：人事院" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{af3907c3-c2bd-4c24-95ac-2d67dd017e45}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,123,58,255,rgb:0.6078431,0.4823529,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11103：内閣法制局" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{ee1fb459-f1a8-4945-a103-40160d8fa1a4}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="150,108,218,255,rgb:0.5882353,0.4235294,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11110：内閣府" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{4d21897d-a0aa-4f11-bbd7-23d42f3e5b50}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,225,61,255,rgb:0.1764706,0.8823529,0.2392157,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11111：内閣官房" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{a92abd20-a6a5-4c94-bcd9-e24e6601d0e6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,58,78,255,rgb:0.6078431,0.227451,0.3058824,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11112：宮内庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f78b87e3-6dea-40c6-8e80-abdf3914d475}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,162,218,255,rgb:0.4235294,0.6352941,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11113：金融庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{4b9a4850-060f-4556-a98e-dc8774bfd421}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="186,225,45,255,rgb:0.7294118,0.8823529,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11114：公正取引委員会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{35c5d26c-e921-4b36-b107-35beb00b1b41}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="147,58,155,255,rgb:0.5764706,0.227451,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11115：消費者庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{a98fe8f1-4e57-4ab0-a8c9-79304fa7d867}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,218,177,255,rgb:0.4235294,0.854902,0.6941176,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11116：復興庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d98afbe7-574d-431f-a575-dd8159eb229a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,106,45,255,rgb:0.8823529,0.4156863,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11120：国家公安委員会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{237cfbb7-f7ad-419f-a492-db1cc806175b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="63,58,155,255,rgb:0.2470588,0.227451,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11121：警察庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{a0d5a7f2-89d4-4dde-b224-6805144d755b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="135,218,108,255,rgb:0.5294118,0.854902,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11131：防衛施設庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{a03232c5-3e04-4dfc-acdb-66eef0cbc78b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,45,141,255,rgb:0.8823529,0.1764706,0.5529412,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11132：防衛省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{77e93fbf-1193-41d6-9c98-8222b6d0669a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,138,155,255,rgb:0.227451,0.5411765,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11140：総務省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{08a8d298-7f8a-4d1f-8a48-7d43bc732fea}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,205,108,255,rgb:0.854902,0.8039216,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11142：消防庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{4f703335-e7fa-4116-bdfd-c1e8c1038f50}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="151,45,225,255,rgb:0.5921569,0.1764706,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11144：公害等調整委員会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c689d642-73de-41db-8849-bba8b171ab73}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,155,87,255,rgb:0.227451,0.6078431,0.3411765,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11150：法務省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1a49fa5f-0994-46eb-bf25-96c0df68abff}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,108,255,rgb:0.854902,0.4235294,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11151：検察庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1b3af31e-a7d3-4cc9-96fb-4446184264a4}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,96,225,255,rgb:0.1764706,0.3764706,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11152：公安調査庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d1894b6d-b835-4746-bb50-65fe341059c6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="114,155,58,255,rgb:0.4470588,0.6078431,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11153：公安審査委員会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{9f449df8-0a30-4846-a71b-ec1dc1b5f1dd}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,203,255,rgb:0.854902,0.4235294,0.7960784,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11160：外務省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{2e1c6e33-b26a-4a51-9c98-e2ca019a8967}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,225,195,255,rgb:0.1764706,0.8823529,0.7647059,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11161：外国公館" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{ca31ed31-b8a3-469d-89ab-ade20247c1ad}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,111,58,255,rgb:0.6078431,0.4352941,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11170：財務省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{bda6d70b-1b64-4874-961c-2847fbe2fcef}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="136,108,218,255,rgb:0.5333333,0.4235294,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11171：国税庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{86f01c0a-657b-4d81-afe1-d5b43afeb2ac}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="51,225,45,255,rgb:0.2,0.8823529,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11180：文部科学省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{5e737bb7-eb19-4840-827f-5830f8a9736f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,58,90,255,rgb:0.6078431,0.227451,0.3529412,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11181：文化庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{0d53f1c2-e94d-498a-9752-51fc8a1c79f6}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,176,218,255,rgb:0.4235294,0.6901961,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11190：厚生労働省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{cfbea79e-52cb-4581-9ad1-a0ef46e977e4}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="209,225,45,255,rgb:0.8196078,0.8823529,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11191：社会保険庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d95aaaf3-3573-4e0d-89ce-88afd6d650db}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="135,58,155,255,rgb:0.5294118,0.227451,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11192：中央労働委員会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{6f57fef1-95e3-4895-a0a0-947d63ea2a23}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,218,163,255,rgb:0.4235294,0.854902,0.6392157,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11200：農林水産省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f3cf1303-1c56-456d-b785-ed108e42d2b2}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,83,45,255,rgb:0.8823529,0.3254902,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11202：林野庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c17810f9-4b8d-4d62-a625-9be49c02843a}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,66,155,255,rgb:0.227451,0.2588235,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11203：水産庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{ed1d9730-e8b9-42da-a7d9-4e0235714905}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="149,218,108,255,rgb:0.5843137,0.854902,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11210：経済産業省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d81599f8-5446-41ea-8c74-9fed02ddd5bf}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,45,164,255,rgb:0.8823529,0.1764706,0.6431373,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11211：資源エネルギー庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{a83e9971-8f7a-438f-80ca-f5a72573f4fb}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,150,155,255,rgb:0.227451,0.5882353,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11212：特許庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{27e252d7-04e8-40a9-8e9d-51d73caea331}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,191,108,255,rgb:0.854902,0.7490196,0.4235294,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11213：中小企業庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{d07aa23e-fd97-4315-a95a-eff7a14afd4b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="128,45,225,255,rgb:0.5019608,0.1764706,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11220：国土交通省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{2afafe64-01fe-41ec-9ab3-2982652d589e}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="58,155,75,255,rgb:0.227451,0.6078431,0.2941176,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11221：海上保安庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{04380d20-b17b-4be2-b14b-0df2cc4ee157}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,121,255,rgb:0.854902,0.4235294,0.4745098,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11222：海難審判庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{ae5ed99f-184d-4a44-ae6e-54645e331109}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,119,225,255,rgb:0.1764706,0.4666667,0.8823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11223：気象庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{0aa3c551-29a8-46f1-bd19-d6b880df3dbf}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="126,155,58,255,rgb:0.4941176,0.6078431,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11224：船員労働委員会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{6dbd3585-24a4-4910-be60-adbe5c830a6e}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="218,108,218,255,rgb:0.854902,0.4235294,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11225：観光庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{de9ff1e0-6529-49e8-96fd-6801b9dec7bb}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="45,225,172,255,rgb:0.1764706,0.8823529,0.6745098,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11226：運輸安全委員会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{6baee401-cc02-4821-9fec-067f61f020fd}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,99,58,255,rgb:0.6078431,0.3882353,0.227451,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11227：海難審判所" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{554ee708-52d1-4735-b9ed-00ec616a7189}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="122,108,218,255,rgb:0.4784314,0.4235294,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11230：環境省" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{7cac5d15-6856-4206-83b0-b2f6a0fb2e77}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="74,225,45,255,rgb:0.2901961,0.8823529,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11231：原子力規制委員会" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{f0098370-12d2-4d26-a430-8490b79dfe80}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="155,58,102,255,rgb:0.6078431,0.227451,0.4,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_11240：裁判所" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{a86da830-28f0-40df-8fd9-ecbf07880e27}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,190,218,255,rgb:0.4235294,0.745098,0.854902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_12001：都道府県庁" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{ce08dac1-0d5d-4672-b080-d44e581be4ee}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,217,45,255,rgb:0.8823529,0.8509804,0.1764706,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_12005：都道府県の出先機関" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{43086660-c922-474d-95c8-63ac0bd593ee}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="123,58,155,255,rgb:0.4823529,0.227451,0.6078431,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_国・都道府県の機関分類_13001：保健所" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,国・都道府県の機関分類">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{5f38e5fe-54b6-4b1c-90e3-cc5be78de90d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="108,218,149,255,rgb:0.4235294,0.854902,0.5843137,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_管理者コード_0：その他" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,管理者コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{7beab176-1919-4c11-932d-a17b57d0804f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_管理者コード_1：国" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,管理者コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{33ded7c7-1f00-46cf-8b85-3a82101d9987}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_管理者コード_2：都道府県" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,管理者コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{e06d311f-7e41-46ae-bb18-c6d20881c56b}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_管理者コード_3：市区町村" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,管理者コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{526de35c-bdbe-4632-b441-5a17f00d7a99}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P28_国・都道府県の機関_管理者コード_4：民間" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P28 国・都道府県の機関,管理者コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{c680771e-3103-4160-9d9c-8a946c312b6d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

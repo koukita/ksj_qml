@@ -1,0 +1,634 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="marker" name="KSJ_P20_避難施設_レベル_1：レベル1：国土数値情報と位置が一致" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{48a0c703-d520-4b5f-9014-cf3b2cab3999}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_レベル_2：レベル2：GISデータが整備されている自治体の施設と位置が一致" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5f347927-cf5d-497f-b389-ad448f5d7189}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_レベル_3：レベル3：防災マップ、ハザードマップ、またはWEB地図と位置が一致" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ab71b7ef-61c2-4864-aa41-4df45f42a043}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_レベル_4：レベル4：国土数値情報と位置が異なりレベル3と位置が一致" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,レベル">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{9fd398e7-32ff-4216-924e-f64c1ff5e433}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_その他_0：該当しない" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:その他">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{943fb391-719b-4545-b7b4-84e6670b4019}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="217,217,217,255,rgb:0.8509804,0.8509804,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_その他_1：該当する" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:その他">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{35e148c4-fbe1-4055-a8f0-09dbf94ea545}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="230,85,13,255,rgb:0.9019608,0.3333333,0.0509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_地震災害_0：該当しない" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:地震災害">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1d139cd6-6fec-44d9-bf89-20bc0f10858e}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="217,217,217,255,rgb:0.8509804,0.8509804,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_地震災害_1：該当する" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:地震災害">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{23c6a60b-cc50-43cd-871b-b5e79eb8edb5}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="230,85,13,255,rgb:0.9019608,0.3333333,0.0509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_指定なし_0：該当しない" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:指定なし">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c21ec635-b36c-4b1e-9d68-5b4e2a5920b5}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="217,217,217,255,rgb:0.8509804,0.8509804,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_指定なし_1：該当する" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:指定なし">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ff71b7d4-ccbc-4302-a515-b8c57e00d07b}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="230,85,13,255,rgb:0.9019608,0.3333333,0.0509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_水害_0：該当しない" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:水害">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d5f492aa-8956-4e69-8f25-24058385464c}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="217,217,217,255,rgb:0.8509804,0.8509804,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_水害_1：該当する" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:水害">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{06005c94-712a-4a43-9819-17fe6e8c263c}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="230,85,13,255,rgb:0.9019608,0.3333333,0.0509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_津波災害_0：該当しない" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:津波災害">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{18d8e29c-37de-4249-9e0f-5e254b0f575f}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="217,217,217,255,rgb:0.8509804,0.8509804,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_津波災害_1：該当する" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:津波災害">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b9d94dd2-6480-428b-92c5-ed7831e9e63e}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="230,85,13,255,rgb:0.9019608,0.3333333,0.0509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_火山災害_0：該当しない" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:火山災害">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6648d8bb-38eb-4699-8c19-6513a2e891e8}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="217,217,217,255,rgb:0.8509804,0.8509804,0.8509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_P20_避難施設_災害分類_火山災害_1：該当する" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,P20 避難施設,災害分類:火山災害">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a53ebf12-685d-4757-81d8-30301007c531}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="230,85,13,255,rgb:0.9019608,0.3333333,0.0509804,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

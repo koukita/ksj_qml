@@ -1,0 +1,205 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="marker" name="KSJ_P11_バス停留所_バス区分コード1_1：路線バス（民間）" frame_rate="10" tags="国土数値情報,P11 バス停留所,バス区分コード1">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleMarker" id="{1fdeab8d-c483-4bd9-a21f-273f7db4aa20}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="55,126,184,255,rgb:0.2156863,0.4941176,0.7215686,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="marker" name="KSJ_P11_バス停留所_バス区分コード1_2：路線バス（公営）" frame_rate="10" tags="国土数値情報,P11 バス停留所,バス区分コード1">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleMarker" id="{94cd199d-a453-4efc-be48-77ba8a39eab4}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="27,158,119,255,rgb:0.1058824,0.6196078,0.4666667,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="marker" name="KSJ_P11_バス停留所_バス区分コード1_3：コミュニティバス" frame_rate="10" tags="国土数値情報,P11 バス停留所,バス区分コード1">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleMarker" id="{60426044-c000-4f8f-96bb-b57bf6f39eda}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="254,153,41,255,rgb:0.9960784,0.6,0.1607843,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="marker" name="KSJ_P11_バス停留所_バス区分コード1_4：デマンドバス" frame_rate="10" tags="国土数値情報,P11 バス停留所,バス区分コード1">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleMarker" id="{f9744bda-f481-4d0e-a0ce-99b2b31a9876}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="152,78,163,255,rgb:0.5960784,0.3058824,0.6392157,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol force_rhr="0" clip_to_extent="1" is_animated="0" alpha="1" type="marker" name="KSJ_P11_バス停留所_バス区分コード1_5：その他" frame_rate="10" tags="国土数値情報,P11 バス停留所,バス区分コード1">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" pass="0" class="SimpleMarker" id="{376f90a7-ad13-452e-b31c-fa877f3295da}">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="150,150,150,255,rgb:0.5882353,0.5882353,0.5882353,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

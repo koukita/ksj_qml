@@ -1,0 +1,3300 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_01：北海道" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{28b2bbff-d956-4874-8a66-f44154b0fe9c}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="58,126,155,255,rgb:0.227451,0.4941176,0.6078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_02：青森県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{3987cd69-e070-41c4-9de7-644153928d5a}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="217,218,108,255,rgb:0.8509804,0.854902,0.4235294,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_03：岩手県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f13522eb-b924-481b-9728-cb150f7b1306}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="174,45,225,255,rgb:0.6823529,0.1764706,0.8823529,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_04：宮城県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b37491a5-4b5d-4f65-b9ee-13290ae36fa7}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="58,155,99,255,rgb:0.227451,0.6078431,0.3882353,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_05：秋田県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6eb84059-d963-483b-84ea-61cf2fc0e912}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="218,122,108,255,rgb:0.854902,0.4784314,0.4235294,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_06：山形県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{daeb0569-ad51-4cc7-9c6c-3af3b5cfc069}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="45,73,225,255,rgb:0.1764706,0.2862745,0.8823529,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_07：福島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{89c5bc24-68f5-41c6-9cc2-2cfe6549c572}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="102,155,58,255,rgb:0.4,0.6078431,0.227451,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_08：茨城県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{4aaf477a-1188-45dd-a606-109c1bc52da7}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="218,108,189,255,rgb:0.854902,0.4235294,0.7411765,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_09：栃木県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0439d2c1-0ca6-4706-ab6a-e96e08f6b50c}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="45,225,218,255,rgb:0.1764706,0.8823529,0.854902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_10：群馬県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{afce5d03-11b1-4d5e-8639-2860039dfccd}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="155,123,58,255,rgb:0.6078431,0.4823529,0.227451,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_11：埼玉県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d7215e5c-b5f2-45f4-b58d-a6fdf230b749}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="150,108,218,255,rgb:0.5882353,0.4235294,0.854902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_12：千葉県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{86ece201-f31f-44e7-8182-b11f7535699b}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="45,225,61,255,rgb:0.1764706,0.8823529,0.2392157,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_13：東京都" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{069109a6-cc51-4190-9014-20141ab51b0d}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="155,58,78,255,rgb:0.6078431,0.227451,0.3058824,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_14：神奈川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2bb96345-e30a-466f-82cf-bd01c0d6fa9c}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="108,162,218,255,rgb:0.4235294,0.6352941,0.854902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_15：新潟県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a5e635bb-e14c-4ba6-ba23-7ba07ceba95c}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="186,225,45,255,rgb:0.7294118,0.8823529,0.1764706,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_16：富山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{41432e03-68db-43d2-82ca-e5ff3314c0f7}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="147,58,155,255,rgb:0.5764706,0.227451,0.6078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_17：石川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c9da31cc-1485-40ca-b27b-f14a8572bc56}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="108,218,177,255,rgb:0.4235294,0.854902,0.6941176,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_18：福井県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{74c8296d-46d0-413f-a203-8298f8aa4701}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="225,106,45,255,rgb:0.8823529,0.4156863,0.1764706,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_19：山梨県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{23ccee32-cdfe-416f-bb6a-f89c604e3f71}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="63,58,155,255,rgb:0.2470588,0.227451,0.6078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_20：長野県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{71ba8239-cef0-4135-90ae-e253238be3e2}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="135,218,108,255,rgb:0.5294118,0.854902,0.4235294,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_21：岐阜県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{afc72d69-5201-4c78-a744-be452d89642f}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="225,45,141,255,rgb:0.8823529,0.1764706,0.5529412,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_22：静岡県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6ea44c73-362f-4cec-ae60-c2c6cee78d8e}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="58,138,155,255,rgb:0.227451,0.5411765,0.6078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_23：愛知県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d6180fea-0f9c-41c0-ac0f-fd9f0f206fac}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="218,205,108,255,rgb:0.854902,0.8039216,0.4235294,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_24：三重県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{cdefdda6-d798-4c45-832d-1b60e668d39e}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="151,45,225,255,rgb:0.5921569,0.1764706,0.8823529,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_25：滋賀県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0a43f1cd-d709-4c01-a1ae-fdbbfe3c005b}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="58,155,87,255,rgb:0.227451,0.6078431,0.3411765,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_26：京都府" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{17758df0-9653-4cc3-8099-8e722965d659}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="218,108,108,255,rgb:0.854902,0.4235294,0.4235294,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_27：大阪府" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{fb81c657-d6fe-41b3-8a1b-57ec11a9f915}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="45,96,225,255,rgb:0.1764706,0.3764706,0.8823529,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_28：兵庫県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{67a6118c-4dba-400d-8fda-1e8a82b237ef}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="114,155,58,255,rgb:0.4470588,0.6078431,0.227451,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_29：奈良県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f359cc87-f26d-4fb6-a415-99fdd057d663}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="218,108,203,255,rgb:0.854902,0.4235294,0.7960784,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_30：和歌山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5b189907-54d9-43f2-a939-c031be3e803f}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="45,225,195,255,rgb:0.1764706,0.8823529,0.7647059,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_31：鳥取県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{9286feeb-2830-4185-8c5b-e22de42449fc}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="155,111,58,255,rgb:0.6078431,0.4352941,0.227451,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_32：島根県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6acfd630-d0d4-4c3a-b76d-848a35c18a46}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="136,108,218,255,rgb:0.5333333,0.4235294,0.854902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_33：岡山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1b137a97-eebf-40c7-878a-1480859337f3}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="51,225,45,255,rgb:0.2,0.8823529,0.1764706,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_34：広島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{54011b53-05e4-46dc-9535-74824a863cb8}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="155,58,90,255,rgb:0.6078431,0.227451,0.3529412,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_35：山口県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{34bb734b-2a5a-40f8-ae4c-10d7a03e58c8}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="108,176,218,255,rgb:0.4235294,0.6901961,0.854902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_36：徳島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{98f92691-10e1-4c06-a2ae-8b6fc76bba37}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="209,225,45,255,rgb:0.8196078,0.8823529,0.1764706,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_37：香川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{67c1ed21-321d-4915-a067-306f4309dd5d}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="135,58,155,255,rgb:0.5294118,0.227451,0.6078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_38：愛媛県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{23959590-74d6-47d2-a48d-c468cdc948d0}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="108,218,163,255,rgb:0.4235294,0.854902,0.6392157,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_39：高知県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{bc5a6a00-c1cb-4e03-a601-67170b8e3a87}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="225,83,45,255,rgb:0.8823529,0.3254902,0.1764706,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_40：福岡県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{738dfa8d-c85c-421f-9cbf-10086b98ea31}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="58,66,155,255,rgb:0.227451,0.2588235,0.6078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_41：佐賀県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0a069924-289e-41c7-99da-c2eed111f8d8}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="149,218,108,255,rgb:0.5843137,0.854902,0.4235294,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_42：長崎県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{74a6fdb0-f411-4f7e-a791-ca6aa90f2c68}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="225,45,164,255,rgb:0.8823529,0.1764706,0.6431373,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_43：熊本県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b36304ad-b930-4b2d-b03f-8285028901c1}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="58,150,155,255,rgb:0.227451,0.5882353,0.6078431,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_44：大分県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ffb4c03f-261f-4bce-b34f-2c87537be880}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="218,191,108,255,rgb:0.854902,0.7490196,0.4235294,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_45：宮崎県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{071e3f0d-b278-491b-9216-2722add3ce67}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="128,45,225,255,rgb:0.5019608,0.1764706,0.8823529,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_46：鹿児島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{65929652-78c5-45e8-a9ac-c1718803bd5a}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="58,155,75,255,rgb:0.227451,0.6078431,0.2941176,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（点）_都道府県コード_47：沖縄県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{219b9e1e-ec58-4552-bc79-e91319b351fc}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="218,108,121,255,rgb:0.854902,0.4235294,0.4745098,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_01：北海道" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{358077fe-93c7-402c-ba6c-c9495a7a4a7c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,126,155,200,rgb:0.227451,0.4941176,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,75,93,255,rgb:0.1333333,0.2941176,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_02：青森県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5712614e-960f-4bfe-aea3-1a445e2c302a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="217,218,108,200,rgb:0.8509804,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,130,64,255,rgb:0.5098039,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_03：岩手県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2d38798e-fbc3-4299-8d28-5aa6c58fe10a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="174,45,225,200,rgb:0.6823529,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="104,27,135,255,rgb:0.4078431,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_04：宮城県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{3ead5040-9ac7-47d1-9ce6-d40522abe4cb}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,99,200,rgb:0.227451,0.6078431,0.3882353,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,59,255,rgb:0.1333333,0.3647059,0.2313725,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_05：秋田県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6cf468a4-42d9-4926-9d93-c0039fdb8a0a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,122,108,200,rgb:0.854902,0.4784314,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,73,64,255,rgb:0.5098039,0.2862745,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_06：山形県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{72bf9d3f-66d1-43ea-9e46-d24f15603fb1}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,73,225,200,rgb:0.1764706,0.2862745,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,43,135,255,rgb:0.1058824,0.1686275,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_07：福島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{978edbea-a430-4837-a6e1-90ad6d8cdf48}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="102,155,58,200,rgb:0.4,0.6078431,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="61,93,34,255,rgb:0.2392157,0.3647059,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_08：茨城県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{04d14c35-d2a1-44f7-b496-252fe10c0a38}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,189,200,rgb:0.854902,0.4235294,0.7411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,113,255,rgb:0.5098039,0.2509804,0.4431373,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_09：栃木県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e0844c8d-6a3c-40ce-8ec5-5fdbc70cf9c1}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,218,200,rgb:0.1764706,0.8823529,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,130,255,rgb:0.1058824,0.5294118,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_10：群馬県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6e5c24a7-7eae-4e70-8a31-022a2c7cc00b}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,123,58,200,rgb:0.6078431,0.4823529,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,73,34,255,rgb:0.3647059,0.2862745,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_11：埼玉県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1f5bff00-0875-4a01-b3a1-464ca88f229d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="150,108,218,200,rgb:0.5882353,0.4235294,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="90,64,130,255,rgb:0.3529412,0.2509804,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_12：千葉県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{f4323f18-8a72-4c84-afc6-8b8f8c00db77}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,61,200,rgb:0.1764706,0.8823529,0.2392157,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,36,255,rgb:0.1058824,0.5294118,0.1411765,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_13：東京都" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2449cdd8-5e18-4760-a6b9-fd5089885104}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,58,78,200,rgb:0.6078431,0.227451,0.3058824,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,34,46,255,rgb:0.3647059,0.1333333,0.1803922,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_14：神奈川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e82c2807-edc4-4639-b9e5-11fde5814a3a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,162,218,200,rgb:0.4235294,0.6352941,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,97,130,255,rgb:0.2509804,0.3803922,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_15：新潟県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{81e56bdb-930a-4da3-b6d0-95ae7db8b0b4}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="186,225,45,200,rgb:0.7294118,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="111,135,27,255,rgb:0.4352941,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_16：富山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{a774dc61-fce2-4430-a8b1-9f336c6112d2}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="147,58,155,200,rgb:0.5764706,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="88,34,93,255,rgb:0.345098,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_17：石川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ee5d23a0-aa00-4e9d-95cd-842e582c02b8}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,218,177,200,rgb:0.4235294,0.854902,0.6941176,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,130,106,255,rgb:0.2509804,0.5098039,0.4156863,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_18：福井県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{37506092-0b74-4c88-9dbe-45d2825842ca}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,106,45,200,rgb:0.8823529,0.4156863,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,63,27,255,rgb:0.5294118,0.2470588,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_19：山梨県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{3bfc65c7-6b6d-4f7b-90f6-53eeb886670f}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="63,58,155,200,rgb:0.2470588,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="37,34,93,255,rgb:0.145098,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_20：長野県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{33c06e26-c101-4b70-a889-f6bfc9d91225}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="135,218,108,200,rgb:0.5294118,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,130,64,255,rgb:0.3176471,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_21：岐阜県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{803b3d9e-fed3-43b8-adf2-6e371c6fed0d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,45,141,200,rgb:0.8823529,0.1764706,0.5529412,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,27,84,255,rgb:0.5294118,0.1058824,0.3294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_22：静岡県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5e190ed0-a577-42ca-b5c6-7cc5633a2a17}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,138,155,200,rgb:0.227451,0.5411765,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,82,93,255,rgb:0.1333333,0.3215686,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_23：愛知県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{49843170-f8ad-4958-8c8e-b3da4d902fbd}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,205,108,200,rgb:0.854902,0.8039216,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,123,64,255,rgb:0.5098039,0.4823529,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_24：三重県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6c81986e-28ed-4ed7-ad6c-73ab7af3c66f}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="151,45,225,200,rgb:0.5921569,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="90,27,135,255,rgb:0.3529412,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_25：滋賀県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{dc8b1c8f-6d46-402a-b9af-3bbfb0cdc03d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,87,200,rgb:0.227451,0.6078431,0.3411765,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,52,255,rgb:0.1333333,0.3647059,0.2039216,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_26：京都府" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0d99b9bc-9885-4216-9375-b1fe6ca09b02}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,108,200,rgb:0.854902,0.4235294,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,64,255,rgb:0.5098039,0.2509804,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_27：大阪府" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{cc9cb172-4c88-4392-bf92-4385a9b58ecc}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,96,225,200,rgb:0.1764706,0.3764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,57,135,255,rgb:0.1058824,0.2235294,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_28：兵庫県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{d1f5f451-4d51-480d-9a72-c370db82e45e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="114,155,58,200,rgb:0.4470588,0.6078431,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="68,93,34,255,rgb:0.2666667,0.3647059,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_29：奈良県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{49209ff8-af98-47db-ade7-648718b11e7d}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,203,200,rgb:0.854902,0.4235294,0.7960784,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,121,255,rgb:0.5098039,0.2509804,0.4745098,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_30：和歌山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{8a4780df-ff04-46e6-83ad-48c19bab818b}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="45,225,195,200,rgb:0.1764706,0.8823529,0.7647059,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="27,135,117,255,rgb:0.1058824,0.5294118,0.4588235,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_31：鳥取県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{46665035-9cd9-4948-a89e-12e7fb1fa4e9}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,111,58,200,rgb:0.6078431,0.4352941,0.227451,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,66,34,255,rgb:0.3647059,0.2588235,0.1333333,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_32：島根県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{44b38a86-7937-4c3c-8bf0-f1a90a99061c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="136,108,218,200,rgb:0.5333333,0.4235294,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,64,130,255,rgb:0.3176471,0.2509804,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_33：岡山県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{5f455459-156b-4b2a-88aa-ff5b96cb985f}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="51,225,45,200,rgb:0.2,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="30,135,27,255,rgb:0.1176471,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_34：広島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1e296ff0-6083-4d8a-a854-2cb4667fd47a}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="155,58,90,200,rgb:0.6078431,0.227451,0.3529412,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="93,34,54,255,rgb:0.3647059,0.1333333,0.2117647,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_35：山口県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{921972bf-5d6a-4e04-835a-2debb7f6a569}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,176,218,200,rgb:0.4235294,0.6901961,0.854902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,105,130,255,rgb:0.2509804,0.4117647,0.5098039,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_36：徳島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e72eef08-8417-40b3-8547-608ff4978877}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="209,225,45,200,rgb:0.8196078,0.8823529,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="125,135,27,255,rgb:0.4901961,0.5294118,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_37：香川県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6b8c7a17-f999-42f6-aa37-8432c818833c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="135,58,155,200,rgb:0.5294118,0.227451,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="81,34,93,255,rgb:0.3176471,0.1333333,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_38：愛媛県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{171976d1-5549-4e66-8392-dfdda2a47d49}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="108,218,163,200,rgb:0.4235294,0.854902,0.6392157,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="64,130,97,255,rgb:0.2509804,0.5098039,0.3803922,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_39：高知県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b938b167-d7fc-45c8-be05-ea6e41e02818}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,83,45,200,rgb:0.8823529,0.3254902,0.1764706,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,49,27,255,rgb:0.5294118,0.1921569,0.1058824,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_40：福岡県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{31dbf671-1dca-49f7-8304-f94ddfb5e16e}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,66,155,200,rgb:0.227451,0.2588235,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,39,93,255,rgb:0.1333333,0.1529412,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_41：佐賀県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{dfe867c7-e60f-45c7-a311-e450d287d7b7}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="149,218,108,200,rgb:0.5843137,0.854902,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="89,130,64,255,rgb:0.3490196,0.5098039,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_42：長崎県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{70bfacc2-f493-49d2-a98d-cc09e78ff5ba}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,45,164,200,rgb:0.8823529,0.1764706,0.6431373,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,27,98,255,rgb:0.5294118,0.1058824,0.3843137,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_43：熊本県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{51fc842b-c48b-4363-adcc-272e4ea21db4}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,150,155,200,rgb:0.227451,0.5882353,0.6078431,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,90,93,255,rgb:0.1333333,0.3529412,0.3647059,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_44：大分県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{76c75eae-e2ad-4e03-88b4-2ae2bcbf0182}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,191,108,200,rgb:0.854902,0.7490196,0.4235294,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,114,64,255,rgb:0.5098039,0.4470588,0.2509804,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_45：宮崎県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{b9abc2f6-e67f-4f96-8771-fbeacb2cbc06}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="128,45,225,200,rgb:0.5019608,0.1764706,0.8823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="76,27,135,255,rgb:0.2980392,0.1058824,0.5294118,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_46：鹿児島県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{58140593-fb1e-45ae-9a5c-d1f8bba7e430}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="58,155,75,200,rgb:0.227451,0.6078431,0.2941176,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="34,93,45,255,rgb:0.1333333,0.3647059,0.1764706,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A47_急傾斜地崩壊危険区域_急傾斜地崩壊危険区域（面）_都道府県コード_47：沖縄県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A47 急傾斜地崩壊危険区域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{ca2f9342-cc3c-4f2c-ba08-923763058131}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="218,108,121,200,rgb:0.854902,0.4235294,0.4745098,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="130,64,72,255,rgb:0.5098039,0.2509804,0.2823529,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

@@ -1,0 +1,640 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定主体区分_1：都道府県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定主体区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{8aa095c8-c6c8-4fcb-990c-6d2692b3b8e8}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定主体区分_2：市町村" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定主体区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{e3958e73-decc-411f-a086-1a6574b67832}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定理由コード_1：水害（河川）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{11319e65-5863-4240-a023-a1c9bc4bd000}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定理由コード_2：水害（海）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{05ddda8b-d374-4727-b613-4f65d4213925}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定理由コード_3：水害（河川・海）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{0bd9e8c8-5a08-4f67-ba1a-351bbd092cde}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定理由コード_4：急傾斜地崩壊等" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{524bc854-47ff-490e-b3de-363ed69bbffa}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定理由コード_5：地すべり等" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{47979452-aa6c-4fad-b60d-9ac12728d20a}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定理由コード_6：火山被害" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{934e1652-f576-4d36-a204-61ba66c13b0a}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="marker" name="KSJ_A48_災害危険区域_災害危険区域（点）_指定理由コード_7：その他" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{c9c5fd8c-3d2a-48bd-b2ef-a3f59c6d4ede}" pass="0" enabled="1" locked="0" class="SimpleMarker">
+        <Option type="Map">
+          <Option type="QString" name="angle" value="0" />
+          <Option type="QString" name="cap_style" value="square" />
+          <Option type="QString" name="color" value="176,122,161,255,rgb:0.6901961,0.4784314,0.6313725,1" />
+          <Option type="QString" name="horizontal_anchor_point" value="1" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="name" value="circle" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="255,255,255,255,rgb:1,1,1,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.4" />
+          <Option type="QString" name="outline_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="scale_method" value="diameter" />
+          <Option type="QString" name="size" value="3.2" />
+          <Option type="QString" name="size_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="size_unit" value="MM" />
+          <Option type="QString" name="vertical_anchor_point" value="1" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定主体区分_1：都道府県" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定主体区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{35687012-18e5-4843-8cae-7aaabf7d0370}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定主体区分_2：市町村" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定主体区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{bc544992-b1e2-44da-b9c8-b2dab3a2a28f}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定理由コード_1：水害（河川）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{1487e3f2-94f7-4198-aef1-f1b5a377d22c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定理由コード_2：水害（海）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2e88f068-a8dc-40e8-a3fc-e119c62bbed4}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定理由コード_3：水害（河川・海）" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{09c9eacc-53bb-491e-af9b-30dc4b5e1212}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定理由コード_4：急傾斜地崩壊等" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{2fc841c0-cc1d-4544-b13c-55b0e4329893}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="118,183,178,200,rgb:0.4627451,0.7176471,0.6980392,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="70,109,106,255,rgb:0.2745098,0.427451,0.4156863,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定理由コード_5：地すべり等" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{da7489b6-ca5c-471d-8a32-3998e51433e7}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="89,161,79,200,rgb:0.3490196,0.6313725,0.3098039,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="53,96,47,255,rgb:0.2078431,0.3764706,0.1843137,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定理由コード_6：火山被害" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{6342209b-1cf9-4684-9f18-7e7d89ddb0fb}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="237,201,72,200,rgb:0.9294118,0.7882353,0.2823529,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="142,120,43,255,rgb:0.5568627,0.4705882,0.1686275,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol type="fill" name="KSJ_A48_災害危険区域_災害危険区域（面）_指定理由コード_7：その他" frame_rate="10" is_animated="0" alpha="1" clip_to_extent="1" force_rhr="0" tags="国土数値情報,A48 災害危険区域,指定理由コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option type="QString" name="name" value="" />
+          <Option name="properties" />
+          <Option type="QString" name="type" value="collection" />
+        </Option>
+      </data_defined_properties>
+      <layer id="{68cd8ec7-d752-4615-8b60-24cacc9eff5c}" pass="0" enabled="1" locked="0" class="SimpleFill">
+        <Option type="Map">
+          <Option type="QString" name="border_width_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="color" value="176,122,161,200,rgb:0.6901961,0.4784314,0.6313725,0.7843137" />
+          <Option type="QString" name="joinstyle" value="bevel" />
+          <Option type="QString" name="offset" value="0,0" />
+          <Option type="QString" name="offset_map_unit_scale" value="3x:0,0,0,0,0,0" />
+          <Option type="QString" name="offset_unit" value="MM" />
+          <Option type="QString" name="outline_color" value="105,73,96,255,rgb:0.4117647,0.2862745,0.3764706,1" />
+          <Option type="QString" name="outline_style" value="solid" />
+          <Option type="QString" name="outline_width" value="0.26" />
+          <Option type="QString" name="outline_width_unit" value="MM" />
+          <Option type="QString" name="style" value="solid" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option type="QString" name="name" value="" />
+            <Option name="properties" />
+            <Option type="QString" name="type" value="collection" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

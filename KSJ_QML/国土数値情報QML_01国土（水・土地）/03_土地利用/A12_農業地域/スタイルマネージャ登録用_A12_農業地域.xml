@@ -1,0 +1,2552 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_01：都市地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{43232088-7b87-4f5a-a0f1-40e57d623fa1}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_02：市街化区域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c53d2f41-ef82-4872-9ebe-f4623c95a100}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_03：市街化調整区域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{fd52e5b4-0dad-4aa5-949f-93ea3afb68f4}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_04：その他用途地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{859b7e68-2da4-414c-b5a7-2bd3be04ee02}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="118,183,178,200,rgb:0.4627451,0.7176471,0.6980392,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="70,109,106,255,rgb:0.2745098,0.427451,0.4156863,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_05：農業地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{61aa95f5-5906-448b-ab93-92bdead231bf}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="89,161,79,200,rgb:0.3490196,0.6313725,0.3098039,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="53,96,47,255,rgb:0.2078431,0.3764706,0.1843137,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_06：農用地区域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{60b817b1-feac-4b11-8755-7fe4b95b99c9}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="237,201,72,200,rgb:0.9294118,0.7882353,0.2823529,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="142,120,43,255,rgb:0.5568627,0.4705882,0.1686275,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_07：森林地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{3cd1f2d3-efd6-4b84-b421-741da505ab45}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="176,122,161,200,rgb:0.6901961,0.4784314,0.6313725,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="105,73,96,255,rgb:0.4117647,0.2862745,0.3764706,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_08：国有林" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{bc1111e8-c2ff-4288-8b94-3a5089217359}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,157,167,200,rgb:1,0.6156863,0.654902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,94,100,255,rgb:0.6,0.3686275,0.3921569,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_09：地域森林計画対象民有林" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{bbf3f79d-25cd-4c46-8ee5-5339e76d46cb}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="156,117,95,200,rgb:0.6117647,0.4588235,0.372549,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="93,70,57,255,rgb:0.3647059,0.2745098,0.2235294,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_10：保安林" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{63e4de63-58e9-4df1-a74b-e53841d3569b}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="186,176,172,200,rgb:0.7294118,0.6901961,0.6745098,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="111,105,103,255,rgb:0.4352941,0.4117647,0.4039216,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_11：自然公園地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{f4660bb0-371b-4b90-bd8d-be3b972abecb}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="31,119,180,200,rgb:0.1215686,0.4666667,0.7058824,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="18,71,108,255,rgb:0.0705882,0.2784314,0.4235294,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_12：特別地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{ff4d6dd0-ba5c-469a-8fd4-8acac5644cdc}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="148,103,189,200,rgb:0.5803922,0.4039216,0.7411765,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="88,61,113,255,rgb:0.345098,0.2392157,0.4431373,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_13：特別保護地区" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{65f12955-58e6-4802-b727-1fb19dce2d03}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="140,86,75,200,rgb:0.5490196,0.3372549,0.2941176,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="84,51,45,255,rgb:0.3294118,0.2,0.1764706,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_14：自然保全地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{2e86c95e-0446-433a-88a9-bbad438ede47}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="227,119,194,200,rgb:0.8901961,0.4666667,0.7607843,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="136,71,116,255,rgb:0.5333333,0.2784314,0.454902,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_15：原生自然環境保全地域" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c6f4c408-ff0b-4608-aed0-8b2b7409b413}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="127,127,127,200,rgb:0.4980392,0.4980392,0.4980392,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="76,76,76,255,rgb:0.2980392,0.2980392,0.2980392,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_レイヤ番号_16：特別地区" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,レイヤ番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{f230bbaf-36fe-482b-9e7f-b2954f0019f3}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="188,189,34,200,rgb:0.7372549,0.7411765,0.1333333,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="112,113,20,255,rgb:0.4392157,0.4431373,0.0784314,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_主題番号_001：土地利用基本計画" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,主題番号">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{ac8446b9-5272-4923-a8eb-8b785f93e179}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_内外区分_00：毛羽無し" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,内外区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{a022fd17-0ff5-4242-b266-112567ed1a77}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_内外区分_01：内向き" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,内外区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{89528358-6ba0-4e53-a2de-267fabac19c2}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_内外区分_02：外向き" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,内外区分">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{d310050c-477f-470c-9a4a-47afa4b21e63}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_00：北海道以外の都府県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{b69384fb-266f-4c0c-9848-8328a7b3062c}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="78,121,167,200,rgb:0.3058824,0.4745098,0.654902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="46,72,100,255,rgb:0.1803922,0.2823529,0.3921569,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_01：石狩振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{0d9bce92-5011-43ca-a778-6c4b2a998ee5}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="242,142,43,200,rgb:0.9490196,0.5568627,0.1686275,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="145,85,25,255,rgb:0.5686275,0.3333333,0.0980392,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_02：渡島総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c27669ce-95ac-4ca0-a7d7-2ae4ae9c7b7a}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="225,87,89,200,rgb:0.8823529,0.3411765,0.3490196,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="135,52,53,255,rgb:0.5294118,0.2039216,0.2078431,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_03：檜山振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{342590be-f1e6-4f8e-b1ef-0c38c4cc36de}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="118,183,178,200,rgb:0.4627451,0.7176471,0.6980392,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="70,109,106,255,rgb:0.2745098,0.427451,0.4156863,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_04：後志総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{4e2a7a5e-6a19-41a2-bcce-e43864ddbe26}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="89,161,79,200,rgb:0.3490196,0.6313725,0.3098039,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="53,96,47,255,rgb:0.2078431,0.3764706,0.1843137,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_05：空知総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{b4c2ddec-c830-41cc-93c7-b70434daf688}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="237,201,72,200,rgb:0.9294118,0.7882353,0.2823529,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="142,120,43,255,rgb:0.5568627,0.4705882,0.1686275,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_06：上川総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{495b45d1-e7a6-41b5-b327-b858e18003f7}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="176,122,161,200,rgb:0.6901961,0.4784314,0.6313725,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="105,73,96,255,rgb:0.4117647,0.2862745,0.3764706,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_07：留萌振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c791883e-c34c-40f2-9c48-06ec2eeb9bc7}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="255,157,167,200,rgb:1,0.6156863,0.654902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="153,94,100,255,rgb:0.6,0.3686275,0.3921569,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_08：宗谷総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{5dd200e7-1b5f-4590-b2d6-720071e189a5}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="156,117,95,200,rgb:0.6117647,0.4588235,0.372549,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="93,70,57,255,rgb:0.3647059,0.2745098,0.2235294,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_09：網走総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{58e77037-f12e-480d-b070-f6acdef15ddb}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="186,176,172,200,rgb:0.7294118,0.6901961,0.6745098,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="111,105,103,255,rgb:0.4352941,0.4117647,0.4039216,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_10：胆振総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{58f3f35a-3f62-4931-a37b-a5a68aca7b12}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="31,119,180,200,rgb:0.1215686,0.4666667,0.7058824,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="18,71,108,255,rgb:0.0705882,0.2784314,0.4235294,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_11：日高振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{eb27f7b0-6452-436a-bbe3-896a519f8703}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="148,103,189,200,rgb:0.5803922,0.4039216,0.7411765,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="88,61,113,255,rgb:0.345098,0.2392157,0.4431373,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_12：十勝総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{cf5286df-a31d-48de-989e-ebe8aaadafa0}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="140,86,75,200,rgb:0.5490196,0.3372549,0.2941176,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="84,51,45,255,rgb:0.3294118,0.2,0.1764706,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_13：釧路総合振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{8b72d98e-d6bb-4564-ae4b-cc31c7773484}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="227,119,194,200,rgb:0.8901961,0.4666667,0.7607843,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="136,71,116,255,rgb:0.5333333,0.2784314,0.454902,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_地区コード_14：根室振興局" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,地区コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{0e570df6-7eaf-4173-bfef-619be9cfa263}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="127,127,127,200,rgb:0.4980392,0.4980392,0.4980392,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="76,76,76,255,rgb:0.2980392,0.2980392,0.2980392,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_01：北海道" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{6c1de199-5a86-40e0-9b92-2ecb1f3a6eae}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="58,126,155,200,rgb:0.227451,0.4941176,0.6078431,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="34,75,93,255,rgb:0.1333333,0.2941176,0.3647059,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_02：青森県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{2c44be08-a817-4523-b8a2-3863feecc2a5}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="217,218,108,200,rgb:0.8509804,0.854902,0.4235294,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,130,64,255,rgb:0.5098039,0.5098039,0.2509804,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_03：岩手県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{d1bfa436-a33d-4c46-81b9-a73b9e0da251}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="174,45,225,200,rgb:0.6823529,0.1764706,0.8823529,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="104,27,135,255,rgb:0.4078431,0.1058824,0.5294118,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_04：宮城県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{162932f0-9e48-4f39-bf29-b13137a92866}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="58,155,99,200,rgb:0.227451,0.6078431,0.3882353,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="34,93,59,255,rgb:0.1333333,0.3647059,0.2313725,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_05：秋田県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{f4b57f04-baf7-4dc5-b765-21900b675bab}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="218,122,108,200,rgb:0.854902,0.4784314,0.4235294,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,73,64,255,rgb:0.5098039,0.2862745,0.2509804,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_06：山形県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{97f5c2c8-ed9a-4b99-be62-e8e4df2ecd35}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="45,73,225,200,rgb:0.1764706,0.2862745,0.8823529,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="27,43,135,255,rgb:0.1058824,0.1686275,0.5294118,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_07：福島県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{2ede469d-3110-4fd6-9f55-f8aa7a394493}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="102,155,58,200,rgb:0.4,0.6078431,0.227451,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="61,93,34,255,rgb:0.2392157,0.3647059,0.1333333,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_08：茨城県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c229927c-5a75-406b-9efc-7079b100a905}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="218,108,189,200,rgb:0.854902,0.4235294,0.7411765,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,64,113,255,rgb:0.5098039,0.2509804,0.4431373,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_09：栃木県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{b680ef40-8005-4532-a5d7-2c2f20a34e74}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="45,225,218,200,rgb:0.1764706,0.8823529,0.854902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="27,135,130,255,rgb:0.1058824,0.5294118,0.5098039,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_10：群馬県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{b43afa43-1804-4a11-800d-95822f66dd0a}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="155,123,58,200,rgb:0.6078431,0.4823529,0.227451,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="93,73,34,255,rgb:0.3647059,0.2862745,0.1333333,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_11：埼玉県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{dafaf859-d7f6-4a65-b1d4-e9162a895904}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="150,108,218,200,rgb:0.5882353,0.4235294,0.854902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="90,64,130,255,rgb:0.3529412,0.2509804,0.5098039,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_12：千葉県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{0823169c-3050-4eae-ae15-c58ee586730b}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="45,225,61,200,rgb:0.1764706,0.8823529,0.2392157,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="27,135,36,255,rgb:0.1058824,0.5294118,0.1411765,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_13：東京都" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{b4e0fb97-9c79-4c91-a246-9f785f2e8e98}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="155,58,78,200,rgb:0.6078431,0.227451,0.3058824,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="93,34,46,255,rgb:0.3647059,0.1333333,0.1803922,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_14：神奈川県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{caa3148d-653b-47a8-b351-11d064216fa0}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="108,162,218,200,rgb:0.4235294,0.6352941,0.854902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="64,97,130,255,rgb:0.2509804,0.3803922,0.5098039,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_15：新潟県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{2af871be-0523-435d-85f4-132ab8780469}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="186,225,45,200,rgb:0.7294118,0.8823529,0.1764706,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="111,135,27,255,rgb:0.4352941,0.5294118,0.1058824,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_16：富山県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{d1239410-865c-4598-821d-ad0990b4fb5b}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="147,58,155,200,rgb:0.5764706,0.227451,0.6078431,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="88,34,93,255,rgb:0.345098,0.1333333,0.3647059,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_17：石川県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{8daac47c-6502-4f76-8db8-34834fc7ae47}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="108,218,177,200,rgb:0.4235294,0.854902,0.6941176,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="64,130,106,255,rgb:0.2509804,0.5098039,0.4156863,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_18：福井県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c0d149b7-de30-4535-8ec2-ef9bbb1938b7}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="225,106,45,200,rgb:0.8823529,0.4156863,0.1764706,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="135,63,27,255,rgb:0.5294118,0.2470588,0.1058824,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_19：山梨県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{aa3338e1-a346-432b-b029-79b3f202976b}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="63,58,155,200,rgb:0.2470588,0.227451,0.6078431,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="37,34,93,255,rgb:0.145098,0.1333333,0.3647059,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_20：長野県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{44c29aad-0940-44a2-9abc-3e543331fd8a}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="135,218,108,200,rgb:0.5294118,0.854902,0.4235294,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="81,130,64,255,rgb:0.3176471,0.5098039,0.2509804,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_21：岐阜県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c229caf9-3913-482d-bc3c-95e8ac1326ac}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="225,45,141,200,rgb:0.8823529,0.1764706,0.5529412,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="135,27,84,255,rgb:0.5294118,0.1058824,0.3294118,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_22：静岡県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{9879f4ea-5313-49b5-81c0-3d8edf1d803c}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="58,138,155,200,rgb:0.227451,0.5411765,0.6078431,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="34,82,93,255,rgb:0.1333333,0.3215686,0.3647059,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_23：愛知県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{11f89975-6fcd-4d48-ab6b-a2bf3002d61d}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="218,205,108,200,rgb:0.854902,0.8039216,0.4235294,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,123,64,255,rgb:0.5098039,0.4823529,0.2509804,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_24：三重県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{a8c6cf42-9128-429b-8a61-c80abca5ba0f}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="151,45,225,200,rgb:0.5921569,0.1764706,0.8823529,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="90,27,135,255,rgb:0.3529412,0.1058824,0.5294118,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_25：滋賀県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{9a2ce212-c541-4fcd-b2db-5383b58f7696}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="58,155,87,200,rgb:0.227451,0.6078431,0.3411765,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="34,93,52,255,rgb:0.1333333,0.3647059,0.2039216,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_26：京都府" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{95452e97-7a7a-416a-b8c6-c351133d67b4}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="218,108,108,200,rgb:0.854902,0.4235294,0.4235294,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,64,64,255,rgb:0.5098039,0.2509804,0.2509804,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_27：大阪府" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{4e41a6a2-7794-404e-9492-588b1870d2f3}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="45,96,225,200,rgb:0.1764706,0.3764706,0.8823529,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="27,57,135,255,rgb:0.1058824,0.2235294,0.5294118,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_28：兵庫県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{9b799049-0886-421e-ae07-ad591b5989e7}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="114,155,58,200,rgb:0.4470588,0.6078431,0.227451,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="68,93,34,255,rgb:0.2666667,0.3647059,0.1333333,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_29：奈良県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{65b86f2b-14b5-419b-ade0-6084d936635b}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="218,108,203,200,rgb:0.854902,0.4235294,0.7960784,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,64,121,255,rgb:0.5098039,0.2509804,0.4745098,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_30：和歌山県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{6ef26efb-f225-40ca-9563-355397131640}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="45,225,195,200,rgb:0.1764706,0.8823529,0.7647059,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="27,135,117,255,rgb:0.1058824,0.5294118,0.4588235,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_31：鳥取県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{4a45b731-72ac-479f-b843-2267b2afc4e3}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="155,111,58,200,rgb:0.6078431,0.4352941,0.227451,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="93,66,34,255,rgb:0.3647059,0.2588235,0.1333333,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_32：島根県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{3a0ebdea-d87a-4774-8312-fb68f6d085ef}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="136,108,218,200,rgb:0.5333333,0.4235294,0.854902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="81,64,130,255,rgb:0.3176471,0.2509804,0.5098039,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_33：岡山県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{72490d71-94cd-4ab8-83d0-d253d892fb51}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="51,225,45,200,rgb:0.2,0.8823529,0.1764706,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="30,135,27,255,rgb:0.1176471,0.5294118,0.1058824,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_34：広島県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{58c2d1be-fa8e-4195-a7b5-fa6f8fb81dc6}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="155,58,90,200,rgb:0.6078431,0.227451,0.3529412,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="93,34,54,255,rgb:0.3647059,0.1333333,0.2117647,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_35：山口県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{711d91c7-05ab-43ea-a947-feb1d949cc03}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="108,176,218,200,rgb:0.4235294,0.6901961,0.854902,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="64,105,130,255,rgb:0.2509804,0.4117647,0.5098039,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_36：徳島県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{d7a70f75-1f62-4874-b777-a89d42feac71}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="209,225,45,200,rgb:0.8196078,0.8823529,0.1764706,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="125,135,27,255,rgb:0.4901961,0.5294118,0.1058824,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_37：香川県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{927151bd-62e4-4ad0-b08d-14a2c55bbe08}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="135,58,155,200,rgb:0.5294118,0.227451,0.6078431,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="81,34,93,255,rgb:0.3176471,0.1333333,0.3647059,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_38：愛媛県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{4075899d-7b45-4bf0-a20d-325915f69527}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="108,218,163,200,rgb:0.4235294,0.854902,0.6392157,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="64,130,97,255,rgb:0.2509804,0.5098039,0.3803922,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_39：高知県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{6c78d1ca-6ce6-42ba-995d-2c345f058a5e}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="225,83,45,200,rgb:0.8823529,0.3254902,0.1764706,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="135,49,27,255,rgb:0.5294118,0.1921569,0.1058824,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_40：福岡県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{44e41ee5-d3e6-4bb0-9605-34eabfa44813}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="58,66,155,200,rgb:0.227451,0.2588235,0.6078431,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="34,39,93,255,rgb:0.1333333,0.1529412,0.3647059,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_41：佐賀県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{e4153ca4-2219-46c0-afe2-386a5d4a13c6}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="149,218,108,200,rgb:0.5843137,0.854902,0.4235294,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="89,130,64,255,rgb:0.3490196,0.5098039,0.2509804,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_42：長崎県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{cea25c2e-0a71-425a-a786-446ffb36d9a3}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="225,45,164,200,rgb:0.8823529,0.1764706,0.6431373,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="135,27,98,255,rgb:0.5294118,0.1058824,0.3843137,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_43：熊本県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{f4ae8882-4a8c-456b-b957-90cdfe378b8d}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="58,150,155,200,rgb:0.227451,0.5882353,0.6078431,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="34,90,93,255,rgb:0.1333333,0.3529412,0.3647059,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_44：大分県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{240f8337-ce9a-4216-ae25-af71b997ec92}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="218,191,108,200,rgb:0.854902,0.7490196,0.4235294,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,114,64,255,rgb:0.5098039,0.4470588,0.2509804,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_45：宮崎県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{02b1cc13-fd40-4b75-bd8a-ac7ce00e4a5d}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="128,45,225,200,rgb:0.5019608,0.1764706,0.8823529,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="76,27,135,255,rgb:0.2980392,0.1058824,0.5294118,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_46：鹿児島県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{84d1cc1a-9201-45bd-8d57-4919100d60a1}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="58,155,75,200,rgb:0.227451,0.6078431,0.2941176,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="34,93,45,255,rgb:0.1333333,0.3647059,0.1764706,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="fill" name="KSJ_A12_農業地域_都道府県コード_47：沖縄県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,A12 農業地域,都道府県コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{d0c6e9ae-14a2-430a-9cb2-784dd3bc3aea}" class="SimpleFill" pass="0">
+        <Option type="Map">
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="border_width_map_unit_scale" />
+          <Option value="218,108,121,200,rgb:0.854902,0.4235294,0.4745098,0.7843137" type="QString" name="color" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="130,64,72,255,rgb:0.5098039,0.2509804,0.2823529,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.26" type="QString" name="outline_width" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="solid" type="QString" name="style" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

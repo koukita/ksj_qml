@@ -1,0 +1,283 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol name="KSJ_P16_研究機関_主体コード_1：国立研究機関_独立行政法人_大学共同利用機関法人" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P16 研究機関,主体コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{8bffbe43-8c6d-41c4-9c42-f2d3d380e86d}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P16_研究機関_主体コード_2：特殊法人_許可法人" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P16 研究機関,主体コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{7b02c394-8421-4ae9-87e4-61097c99ca2f}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P16_研究機関_主体コード_3：公設試験研究機関" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P16 研究機関,主体コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{b29053fb-837a-4114-8f4b-8900c3cbff93}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P16_研究機関_主体コード_4：学校機関" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P16 研究機関,主体コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{1a44a130-8979-4360-a19e-4bc998caa472}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P16_研究機関_主体コード_5：公益法人" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P16 研究機関,主体コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{5a309da3-e96d-4839-98a1-1606cee4d7e3}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P16_研究機関_主体コード_6：企業研究施設" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P16 研究機関,主体コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{72235b1b-4e23-4ffd-93fc-cd66aa56a317}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol name="KSJ_P16_研究機関_主体コード_9：その他機関" force_rhr="0" frame_rate="10" type="marker" clip_to_extent="1" alpha="1" is_animated="0" tags="国土数値情報,P16 研究機関,主体コード">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" name="name" type="QString" />
+          <Option name="properties" />
+          <Option value="collection" name="type" type="QString" />
+        </Option>
+      </data_defined_properties>
+      <layer class="SimpleMarker" enabled="1" id="{eb8a1e05-12f7-4ff0-8f46-288e9f827157}" locked="0" pass="0">
+        <Option type="Map">
+          <Option value="0" name="angle" type="QString" />
+          <Option value="square" name="cap_style" type="QString" />
+          <Option value="176,122,161,255,rgb:0.6901961,0.4784314,0.6313725,1" name="color" type="QString" />
+          <Option value="1" name="horizontal_anchor_point" type="QString" />
+          <Option value="bevel" name="joinstyle" type="QString" />
+          <Option value="circle" name="name" type="QString" />
+          <Option value="0,0" name="offset" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="offset_map_unit_scale" type="QString" />
+          <Option value="MM" name="offset_unit" type="QString" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" name="outline_color" type="QString" />
+          <Option value="solid" name="outline_style" type="QString" />
+          <Option value="0.4" name="outline_width" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="outline_width_map_unit_scale" type="QString" />
+          <Option value="MM" name="outline_width_unit" type="QString" />
+          <Option value="diameter" name="scale_method" type="QString" />
+          <Option value="3.2" name="size" type="QString" />
+          <Option value="3x:0,0,0,0,0,0" name="size_map_unit_scale" type="QString" />
+          <Option value="MM" name="size_unit" type="QString" />
+          <Option value="1" name="vertical_anchor_point" type="QString" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" name="name" type="QString" />
+            <Option name="properties" />
+            <Option value="collection" name="type" type="QString" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>

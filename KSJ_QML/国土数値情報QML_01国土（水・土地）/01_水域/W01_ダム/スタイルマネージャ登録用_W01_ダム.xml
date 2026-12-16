@@ -1,0 +1,1531 @@
+<?xml version='1.0' encoding='utf-8'?>
+<qgis_style version="2">
+  <symbols>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_10：電力会社・電源開発株式会社" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{d3680102-0117-48e7-86bc-197c4f5f3407}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="186,176,172,255,rgb:0.7294118,0.6901961,0.6745098,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_11：その他の企業" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{a4dc67fb-c94f-476b-b11f-cbeac7d80fd6}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="31,119,180,255,rgb:0.1215686,0.4666667,0.7058824,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_12：個人" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{1e531ae6-1aec-41d0-9d0b-26a2425754ce}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="148,103,189,255,rgb:0.5803922,0.4039216,0.7411765,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_13：その他" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{7e697ffa-8b87-4bfa-8141-aad88e9f66b1}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="140,86,75,255,rgb:0.5490196,0.3372549,0.2941176,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_1：国土交通省（各地方整備局、北海道開発局含む）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{1c70b512-9823-4769-838d-1b33bfc39e57}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_2：沖縄開発庁" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{f7032589-4c35-4028-b77b-6ed751774bd4}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_3：農林水産省（各地方農政局含む）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{8f93ad56-2bce-4a5e-a859-4b55bcdda95c}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_4：都道府県" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{4550824f-852e-4a43-8454-d19302aae126}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_5：市区町村" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{1b18d09f-49e5-420c-8100-ce6c320484ab}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_6：水資源開発公団" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{fa01fd2b-4f6f-4c80-993c-22c295c33576}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_7：その他の公共企業体" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{93d49031-3ce5-49de-9313-3f07cc448be9}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="176,122,161,255,rgb:0.6901961,0.4784314,0.6313725,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_8：土地改良区" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{cd442682-ff68-4e23-bb3f-800bbc9eb67b}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="255,157,167,255,rgb:1,0.6156863,0.654902,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_ダム事業者_9：利水組合・用水組合" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,ダム事業者">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{f2446f6f-9581-4710-98c0-3f258440bb91}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="156,117,95,255,rgb:0.6117647,0.4588235,0.372549,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_位置情報精度_1：レベル１（位置精度最高）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,位置情報精度">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{b2b379c9-2aa3-4152-8ed5-c70b566063f1}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_位置情報精度_2：レベル2（位置精度高）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,位置情報精度">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{42a7c38e-27e9-45e1-8fd2-520f8aad1b9e}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_位置情報精度_3：レベル3（位置精度中）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,位置情報精度">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{dc2e0376-9b24-4fa1-9c70-5015f2d8c712}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_位置情報精度_4：レベル4（位置精度低）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,位置情報精度">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{1a050814-1668-4144-ba3f-d83275af5e41}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_位置情報精度_5：レベル5（位置精度低かつ河川名称不明）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,位置情報精度">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c661bb05-18ec-4ce7-9ee8-9a0ec0be7cd3}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_10：中空重力式コンクリートダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{eb1b03d2-36d1-48cc-9f7a-6c107d2b7c9b}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="186,176,172,255,rgb:0.7294118,0.6901961,0.6745098,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_11：マルティプルアーチダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{c73b3400-0bc9-4424-8379-63baf6184b58}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="31,119,180,255,rgb:0.1215686,0.4666667,0.7058824,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_12：ロックフィルダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{739edb2c-cd3a-4b0f-8f91-e037a31f8bf6}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="148,103,189,255,rgb:0.5803922,0.4039216,0.7411765,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_13：台形CSGダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{152b9a8f-3c1a-4f77-9ba6-32683de731a6}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="140,86,75,255,rgb:0.5490196,0.3372549,0.2941176,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_1：アーチダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{e8e0a6be-7ad5-4a76-b69d-e8ec605a9208}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_2：バットレスダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{a6497c74-6c49-4db6-8e87-fae0df1d1202}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_3：アースダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{14b8d22a-e610-4c5e-b3bc-2c059b5de005}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_4：アスファルトフェイシングダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{4ec6bfb0-f224-41ed-acd5-4c3f31433f74}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_5：アスファルトコアダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{61b5054c-c7d1-43c8-8059-454e76a4fa2c}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_6：フローティングゲートダム（可動堰）" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{2d93b67a-8f8d-461a-b74d-6663954a89a7}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_7：重力式コンクリートダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{e81462f2-623a-48d2-88a8-c3781c93a3a8}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="176,122,161,255,rgb:0.6901961,0.4784314,0.6313725,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_8：重力式アーチダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{083db142-2143-468d-bb49-ea2584078f17}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="255,157,167,255,rgb:1,0.6156863,0.654902,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_形式_9：重力式コンクリートダム・フィルダム複合ダム" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,形式">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{60689a85-00d6-4880-95c1-7a2929f80b91}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="156,117,95,255,rgb:0.6117647,0.4588235,0.372549,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_目的_1：洪水調節、農地防災" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,目的">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{34e71375-4caf-4c0e-8988-d4ba66193587}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="78,121,167,255,rgb:0.3058824,0.4745098,0.654902,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_目的_2：不特定用水、河川維持用水" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,目的">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{9e5a8dcc-7b8e-494c-b244-5cabb0a5d820}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="242,142,43,255,rgb:0.9490196,0.5568627,0.1686275,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_目的_3：灌漑、特定(新規)灌漑用水" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,目的">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{56d7c584-58fe-4fe9-b84d-d4e8cd70b551}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="225,87,89,255,rgb:0.8823529,0.3411765,0.3490196,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_目的_4：上水道用水" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,目的">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{baa99e0e-b256-4daf-8ddc-bbb02f5884ae}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="118,183,178,255,rgb:0.4627451,0.7176471,0.6980392,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_目的_5：工業用水道用水" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,目的">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{0030d595-34b8-48bf-829f-7392c806c41d}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="89,161,79,255,rgb:0.3490196,0.6313725,0.3098039,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_目的_6：発電" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,目的">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{d52227ba-001b-4d55-a585-ea4c759ae8fd}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="237,201,72,255,rgb:0.9294118,0.7882353,0.2823529,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_目的_7：消流雪用水" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,目的">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{ceefed57-3625-4feb-ad64-97e33ede6d49}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="176,122,161,255,rgb:0.6901961,0.4784314,0.6313725,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+    <symbol is_animated="0" force_rhr="0" type="marker" name="KSJ_W01_ダム_目的_8：レクリエーション" clip_to_extent="1" alpha="1" frame_rate="10" tags="国土数値情報,W01 ダム,目的">
+      <data_defined_properties>
+        <Option type="Map">
+          <Option value="" type="QString" name="name" />
+          <Option name="properties" />
+          <Option value="collection" type="QString" name="type" />
+        </Option>
+      </data_defined_properties>
+      <layer enabled="1" locked="0" id="{8b53ca24-819e-4337-9095-1782e4a3e929}" class="SimpleMarker" pass="0">
+        <Option type="Map">
+          <Option value="0" type="QString" name="angle" />
+          <Option value="square" type="QString" name="cap_style" />
+          <Option value="255,157,167,255,rgb:1,0.6156863,0.654902,1" type="QString" name="color" />
+          <Option value="1" type="QString" name="horizontal_anchor_point" />
+          <Option value="bevel" type="QString" name="joinstyle" />
+          <Option value="circle" type="QString" name="name" />
+          <Option value="0,0" type="QString" name="offset" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="offset_map_unit_scale" />
+          <Option value="MM" type="QString" name="offset_unit" />
+          <Option value="255,255,255,255,rgb:1,1,1,1" type="QString" name="outline_color" />
+          <Option value="solid" type="QString" name="outline_style" />
+          <Option value="0.4" type="QString" name="outline_width" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="outline_width_map_unit_scale" />
+          <Option value="MM" type="QString" name="outline_width_unit" />
+          <Option value="diameter" type="QString" name="scale_method" />
+          <Option value="3.2" type="QString" name="size" />
+          <Option value="3x:0,0,0,0,0,0" type="QString" name="size_map_unit_scale" />
+          <Option value="MM" type="QString" name="size_unit" />
+          <Option value="1" type="QString" name="vertical_anchor_point" />
+        </Option>
+        <data_defined_properties>
+          <Option type="Map">
+            <Option value="" type="QString" name="name" />
+            <Option name="properties" />
+            <Option value="collection" type="QString" name="type" />
+          </Option>
+        </data_defined_properties>
+      </layer>
+    </symbol>
+  </symbols>
+  <colorramps />
+  <textformats />
+  <labelsettings />
+  <legendpatchshapes />
+  <symbols3d />
+</qgis_style>
